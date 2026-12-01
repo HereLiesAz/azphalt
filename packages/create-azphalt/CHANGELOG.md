@@ -1,5 +1,11 @@
 # create-azphalt
 
+## 0.5.5
+
+### Patch Changes
+
+- 381b4c7: Bump the `template-host-app` template to vite ^8.4.0.
+
 ## 0.5.4
 
 ### Patch Changes
