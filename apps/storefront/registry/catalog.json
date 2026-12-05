@@ -1378,6 +1378,17 @@
       "bytes": 1392
     },
     {
+      "id": "com.hereliesaz.azphalt.otherwise",
+      "version": "0.1.0",
+      "name": "Otherwise",
+      "kind": "skill",
+      "repo": "(local)",
+      "ref": "(local)",
+      "integrity": "sha256-1Cr1sbogV79r5SfvaARDFprqTQHrSvluPQUoBTiLc/g=",
+      "file": "com.hereliesaz.azphalt.otherwise-0.1.0.azp",
+      "bytes": 2916408
+    },
+    {
       "id": "com.hereliesaz.azphalt.pack.3d-environment",
       "version": "1.0.0",
       "name": "3D Environment",
