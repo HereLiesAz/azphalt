@@ -74,7 +74,9 @@ the version on `main`. It has four jobs, in this order:
 1. **version** — bumps `c` and `d` once, commits `version.properties` back to `main`, tags
    `v<a.b.c.d>`, and outputs both the version and the sha it landed on.
 2. **android** — checks out that sha and builds the debug APK.
-3. **desktop** — checks out that sha on Windows, macOS and Linux and builds the installers.
+3. **desktop** — checks out that sha on Windows, macOS and Linux and builds the installers. Only the
+   installers (`.dmg`, `.msi`, `.deb`) are uploaded; the unpacked app bundle and its bundled JRE are
+   not, because release assets are flat and the JRE repeats file names (`limited/` vs `unlimited/`).
 4. **release** — publishes every artifact under `v<a.b.c.d>`, and updates the rolling `latest` release
    to the same assets so existing download links keep working.
 
