@@ -1,1 +1,1 @@
-export { rankAssociations, synthesisInstructionFor, synthesisPromptFor, parseConceptRows, synthesisContextFor, synthesisPromptWithContext, AssociationIndex } from "./otherwise.mjs";
+export { rankAssociations, synthesisInstructionFor, synthesisPromptFor, parseConceptRows, synthesisContextFor, synthesisPromptWithContext, AssociationIndex, WordVectorIndex } from "./otherwise.mjs";
