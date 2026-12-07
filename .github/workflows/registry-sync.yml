@@ -1,6 +1,6 @@
 # centralized-by: HereLiesAz/workflows
 # central-source-path: .github/workflows/registry-sync.yml
-# central-source-sha256: 6741a866bf33f30967c88f97bb0ae4fb4c2e976cd8c076e1ceea30fd7bd5c116
+# central-source-sha256: 83d22958273b14621647b426ff3e0f35527aa76b061a0e10f45778b9516fdf70
 # This file intentionally contains no repository secrets.
 # central-run-tracker: HereLiesAz/workflows
 name: Sync registry from extension repos
