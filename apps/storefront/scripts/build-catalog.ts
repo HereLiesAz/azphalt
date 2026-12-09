@@ -39,6 +39,7 @@
  *   pnpm --filter @azphalt/storefront build-catalog --latest    # move every ref to its default branch head
  *   pnpm --filter @azphalt/storefront build-catalog --only com.hereliesaz.azphalt.timecode
  */
+import { execFile } from "node:child_process";
 import { createHash, createPrivateKey } from "node:crypto";
 import { createGunzip } from "node:zlib";
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
@@ -142,8 +143,8 @@ const signingKey = process.env.AZPHALT_PACKAGE_SIGNING_KEY?.trim() || undefined;
 const signingKeyId = process.env.AZPHALT_PACKAGE_SIGNING_KEY_ID?.trim() || undefined;
 
 /**
- * A GitHub token lifts the anonymous API rate limit. Unauthenticated works fine for public repos,
- * which is what the lockfile pins, so the token is a nicety rather than a requirement.
+ * A GitHub token lifts the API rate limit. Without one, resolve public default-branch HEADs over
+ * Git smart HTTP instead of exhausting the shared anonymous REST quota.
  *
  * It is sent **only** to `api.github.com`. Tarballs come from `codeload.github.com` — a different
  * host, which rejects a bearer token with a bare `404` — and a credential should not be handed to a
@@ -232,7 +233,24 @@ async function api(path: string, accept?: string): Promise<Response> {
 }
 
 /** The default branch's head sha — the target when re-pinning with `--latest`. */
-async function headSha(repo: string): Promise<string> {
+export async function headSha(repo: string): Promise<string> {
+  if (!githubToken) {
+    // GitHub advertises the default branch as HEAD. Resolve the commit without an API token;
+    // the unsigned build must not receive the registry write token or package signing key.
+    if (!/^[A-Za-z0-9-]+\/[A-Za-z0-9_.-]+$/.test(repo) || /\/\.{1,2}$/.test(repo)) {
+      throw new Error(`${repo}: invalid GitHub repository`);
+    }
+    const stdout = await new Promise<string>((resolve, reject) => {
+      execFile("git", ["-c", "credential.helper=", "-c", "core.askPass=", "ls-remote", "--exit-code",
+        `https://github.com/${repo}.git`, "HEAD"], {
+        timeout: 30_000, maxBuffer: 64 * 1024, encoding: "utf8",
+        env: { ...process.env, GIT_TERMINAL_PROMPT: "0", GIT_ASKPASS: "" },
+      }, (error, output) => error ? reject(error) : resolve(output));
+    });
+    const sha = /^([0-9a-f]{40})\tHEAD$/.exec(stdout.trim())?.[1];
+    if (!sha) throw new Error(`${repo}: no valid default-branch HEAD`);
+    return sha;
+  }
   const info = (await api(`/repos/${repo}`)).json() as Promise<{ default_branch?: string }>;
   const branch = (await info).default_branch;
   if (!branch) throw new Error(`${repo}: no default branch`);
