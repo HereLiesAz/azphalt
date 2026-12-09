@@ -21,7 +21,7 @@ describe("committedFileProblem", () => {
       .map((p) => [p.id, committedFileProblem(join(registry, "packages", p.file), p, catalog.signed)] as const)
       .filter(([, problem]) => problem);
     expect(problems).toEqual([]);
-  });
+  }, 60_000); // Validate the entire committed registry, not a single small fixture.
 
   it("notices a package swapped for a different but self-consistent one", () => {
     // The nastier case: not corruption, a well-formed replacement. It verifies on its own, so only the
