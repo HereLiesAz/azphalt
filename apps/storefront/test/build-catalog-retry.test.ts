@@ -17,7 +17,11 @@ import { gzipSync } from "node:zlib";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import tar from "tar-stream";
 
-const { fetchTree } = await import("../scripts/build-catalog");
+const gitMock = vi.hoisted(() => vi.fn());
+vi.mock("node:child_process", () => ({ execFile: gitMock }));
+vi.stubEnv("GITHUB_TOKEN", "");
+const { fetchTree, headSha } = await import("../scripts/build-catalog");
+vi.unstubAllEnvs();
 
 /** A gzipped tarball shaped like GitHub's: every path under one `<repo>-<sha>/` wrapper directory. */
 async function tarball(files: Record<string, string>): Promise<Uint8Array> {
@@ -46,7 +50,43 @@ function abortsMidStream(bytes: Uint8Array): Response {
 // correctly-sized ArrayBuffer. Same pattern as the Worker's download route.
 const ok = (bytes: Uint8Array) => new Response(bytes.slice().buffer, { status: 200 });
 
-afterEach(() => vi.unstubAllGlobals());
+afterEach(() => {
+  vi.unstubAllGlobals();
+  gitMock.mockReset();
+});
+
+describe("headSha without a GitHub API token", () => {
+  const sha = "1234567890abcdef1234567890abcdef12345678";
+
+  it("resolves the public repository HEAD without any REST request", async () => {
+    const fetchMock = vi.fn();
+    vi.stubGlobal("fetch", fetchMock);
+    gitMock.mockImplementation((_command, _args, _options, callback) => callback(null, `${sha}\tHEAD\n`, ""));
+    expect(await headSha("owner/repo")).toBe(sha);
+    expect(fetchMock).not.toHaveBeenCalled();
+    expect(gitMock).toHaveBeenCalledWith("git", [
+      "-c", "credential.helper=", "-c", "core.askPass=", "ls-remote", "--exit-code",
+      "https://github.com/owner/repo.git", "HEAD",
+    ], expect.objectContaining({ timeout: 30_000, env: expect.objectContaining({ GIT_TERMINAL_PROMPT: "0" }) }), expect.any(Function));
+  });
+
+  it("rejects invalid repository names before invoking Git", async () => {
+    await expect(headSha("owner/../other")).rejects.toThrow(/invalid GitHub repository/);
+    expect(gitMock).not.toHaveBeenCalled();
+  });
+
+  it("rejects a missing or malformed HEAD rather than pinning arbitrary output", async () => {
+    for (const output of [`${sha}\trefs/heads/main\n`, "not-a-sha\tHEAD\n", ""]) {
+      gitMock.mockImplementation((_command, _args, _options, callback) => callback(null, output, ""));
+      await expect(headSha("owner/repo")).rejects.toThrow(/no valid default-branch HEAD/);
+    }
+  });
+
+  it("propagates Git failure rather than returning a stale or guessed ref", async () => {
+    gitMock.mockImplementation((_command, _args, _options, callback) => callback(new Error("remote unavailable"), "", ""));
+    await expect(headSha("owner/repo")).rejects.toThrow("remote unavailable");
+  });
+});
 
 describe("fetchTree", () => {
   it("retries a mid-stream abort and returns the tree from a later attempt", async () => {
