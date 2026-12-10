@@ -16,896 +16,896 @@
     {
       "id": "com.hereliesaz.azphalt.3d-protrusion",
       "repo": "HereLiesAz/azphalt-3d-protrusion",
-      "ref": "845f2b6479d5901d302d48145e41efacb7e8312f",
+      "ref": "6b257050b2489a4dd567df5086cdc5d0bf7aa699",
       "version": "1.0.0",
       "integrity": "sha256-DIR24Z5iOngdaERffo3BiW+WrlQBmN+UQJAKCHLTtwA="
     },
     {
       "id": "com.hereliesaz.azphalt.3d-word-flip",
       "repo": "HereLiesAz/azphalt-3d-word-flip",
-      "ref": "4649fe79962bea3b3e479637dce3ccb1e2adc649",
+      "ref": "0713c5a1e7746fb52f6dcea9a8b01ed102aba504",
       "version": "1.2.0",
       "integrity": "sha256-ju7HAegzcMJqXc1CcYR3MhVVMVu7FCbRqtIw0LwBVOk="
     },
     {
       "id": "com.hereliesaz.azphalt.action-glitch",
       "repo": "HereLiesAz/azphalt-action-glitch",
-      "ref": "673bb502669ac1b0d24b0a97c57cde47b7a95231",
+      "ref": "c0d9972f4558d79d969da9e82898ed429be7b3f0",
       "version": "2.0.0",
       "integrity": "sha256-JIXSc89Mex7dls1v+NbBfzkBP7eVUFsp4RNVxOY+dxg="
     },
     {
       "id": "com.hereliesaz.azphalt.active-camouflage",
       "repo": "HereLiesAz/azphalt-active-camouflage",
-      "ref": "f466872c027166046b6fe8fa4235cc995447349d",
+      "ref": "c94b12354fb28d7941c5a224099a06be3818b30d",
       "version": "1.0.0",
       "integrity": "sha256-t6v6UB1WaczVmn+ikkhdPYLsW0sEyc1XQyfhmkwB7aI="
     },
     {
       "id": "com.hereliesaz.azphalt.anamorphic-flare",
       "repo": "HereLiesAz/azphalt-anamorphic-flare",
-      "ref": "09dd3bdb3b939137245f667690f45b1bb46d1c4f",
+      "ref": "5e9eba5b71e6e7bff76aabeb28be54b2d6c8f3bc",
       "version": "1.0.0",
       "integrity": "sha256-q+B5dARiFhgb5c6s1HsqXYvQAK7QVIISJnR8wF7nhBA="
     },
     {
       "id": "com.hereliesaz.azphalt.anger-jiggle",
       "repo": "HereLiesAz/azphalt-anger-jiggle",
-      "ref": "a9518f195cf621ddcdb50b05221116508ba1c8b7",
+      "ref": "85278f865bdc56371d625ee2162879ea3b0fb788",
       "version": "2.0.0",
       "integrity": "sha256-VaWEtEjgoCb7iBM/En457ftF8SHgVgGGTF4wgHCkjJk="
     },
     {
       "id": "com.hereliesaz.azphalt.atmospheric-fog",
       "repo": "HereLiesAz/azphalt-atmospheric-fog",
-      "ref": "03fe707584f23ed30a7a0c4fdb1082377586f078",
+      "ref": "771ecf88573d944e50e2b923854c062fc80f6598",
       "version": "1.0.0",
       "integrity": "sha256-EDz138+Bj8u2rWfuvXaoRApvrIRjYOBl8+iz+3xIgbs="
     },
     {
       "id": "com.hereliesaz.azphalt.audio-skew",
       "repo": "HereLiesAz/azphalt-audio-skew",
-      "ref": "362cb5aa99c388da851297d5c0d1edbfb8b0a960",
+      "ref": "4e9038f476c0750779756657e5d8c5448ef7fafb",
       "version": "2.0.0",
       "integrity": "sha256-wNIj9GnOJhuCTfT61CqSGR8BWmcwM8GQnJAkhhEgP+U="
     },
     {
       "id": "com.hereliesaz.azphalt.auto-reframe",
       "repo": "HereLiesAz/azphalt-auto-reframe",
-      "ref": "5537d8d075ef35c4ad139e390cf7ccffd09a0546",
+      "ref": "a76ef314694e0db7523a02060d70fbc9d9111b0a",
       "version": "1.0.0",
       "integrity": "sha256-Gf2EXka1gLcnj61G5Jj8eTqkmX5thjsBQ5WHpmRrF+A="
     },
     {
       "id": "com.hereliesaz.azphalt.auto-stagger",
       "repo": "HereLiesAz/azphalt-auto-stagger",
-      "ref": "afee93fd01739261a9eefd638b7dbb95c1fba3d9",
+      "ref": "46fd39f09583d81943449d51e32a376c66870a87",
       "version": "2.0.0",
       "integrity": "sha256-xtnSe37bwK7fNwqP1GPwFkHWp9uAGcId8kbcnAdwx30="
     },
     {
       "id": "com.hereliesaz.azphalt.baby-bloom",
       "repo": "HereLiesAz/azphalt-baby-bloom",
-      "ref": "a23fc41a6cd7f984cc1a024ffce607e229be966e",
+      "ref": "56a2c2d146d3d358eae16d156e52203d1a567316",
       "version": "1.0.0",
       "integrity": "sha256-IUD+amNgbum2aLLDEtXp3lg4y0h3byTOb2x49tYqNzw="
     },
     {
       "id": "com.hereliesaz.azphalt.beast-shake",
       "repo": "HereLiesAz/azphalt-beast-shake",
-      "ref": "df090e6c6e0463161957f3fb16de9ac1a2ee0a4b",
+      "ref": "0394a0d23f173381c5ed84712b6e3285c69d38ff",
       "version": "1.2.0",
       "integrity": "sha256-YtitW5E8Izt7/YUL6I8K0YJXYPzkRDcA4Cko1DuKrNQ="
     },
     {
       "id": "com.hereliesaz.azphalt.beat-pulse",
       "repo": "HereLiesAz/azphalt-beat-pulse",
-      "ref": "7853d53421b726285481cdec9a93441aa678f42c",
+      "ref": "d6d1dc37d1e4b51f07036d44e996f287b9184c37",
       "version": "1.0.0",
       "integrity": "sha256-y8ixWT7u5TWlM1+xv/meDTJM6xUw15iGLWD0yTrmd1M="
     },
     {
       "id": "com.hereliesaz.azphalt.bevel-emboss",
       "repo": "HereLiesAz/azphalt-bevel-emboss",
-      "ref": "e74c4e3b3bd9ec98c859dddc90404c3f6f3544e8",
+      "ref": "19372dafc53a5c3cd25eadc0a8fe7611108a8ca8",
       "version": "1.0.0",
       "integrity": "sha256-OcjWfyDqxMQntTtJ/anOyZHpSdDoSmEDDVDzm38vbU8="
     },
     {
       "id": "com.hereliesaz.azphalt.blur-reveal",
       "repo": "HereLiesAz/azphalt-blur-reveal",
-      "ref": "64104cc5525597933c56d23b201b026512bb7cd2",
+      "ref": "312167e09856de7eebfe0aed7a67868daae34c79",
       "version": "1.2.0",
       "integrity": "sha256-CRNLh/8R9rRUbkz4NnnRAbMuulWRHbdK4j2ar62QNeg="
     },
     {
       "id": "com.hereliesaz.azphalt.bounce",
       "repo": "HereLiesAz/azphalt-bounce",
-      "ref": "fab419bd1c4bf8b90ef258e4fe6ccbf3dbfe811f",
+      "ref": "694f1096882063fb4751e3159969d9a3fe4dac2b",
       "version": "1.2.0",
       "integrity": "sha256-fQ/XYtvSFDrL8lkrEKd4vXclhoydK2PIJYIRunv15rM="
     },
     {
       "id": "com.hereliesaz.azphalt.breathe-scale",
       "repo": "HereLiesAz/azphalt-breathe-scale",
-      "ref": "85933e827b85a03b59fd91ba0b5bef05dde80dbf",
+      "ref": "967cd6260257e21d94915ef44e4eb5a8cdb422e0",
       "version": "2.0.0",
       "integrity": "sha256-WgvQj5zdwrJCxxJy9GkxfTqi1LxHaUS3KmDZpGa6V6I="
     },
     {
       "id": "com.hereliesaz.azphalt.camera-controller",
       "repo": "HereLiesAz/azphalt-camera-controller",
-      "ref": "07a3512f80fcb10af86a5ef17cfc3e68fc14edac",
+      "ref": "3ecedc62ff62c1b444f4c98fbd353d4e04aefd7d",
       "version": "1.0.0",
       "integrity": "sha256-qzuVIKRbIW79wCLE6YGyzCDzxrQtds15/cj4gMjrGzw="
     },
     {
       "id": "com.hereliesaz.azphalt.character-stagger",
       "repo": "HereLiesAz/azphalt-character-stagger",
-      "ref": "4ec0da4fe780f2faa1bcc620a002d230d825a4aa",
+      "ref": "213c2fbc2756a1df7ecdaa33a0e6ca2fa8b0b7ad",
       "version": "1.2.0",
       "integrity": "sha256-FyA78I4IPULibrzcVSR4cZM6Se+6/DxTJLZDC1y6HRg="
     },
     {
       "id": "com.hereliesaz.azphalt.checkerboard",
       "repo": "HereLiesAz/azphalt-checkerboard",
-      "ref": "c53be8a1a1457ce27a92e5e61e416e2e6680ba6a",
+      "ref": "1f9721c28b91a8829f362bef2e91cfcbdb56e8aa",
       "version": "1.0.0",
       "integrity": "sha256-K2wxBlOnRGB/W+30Voo9K5Xd4m/NxXC3Z6bV8vFV//8="
     },
     {
       "id": "com.hereliesaz.azphalt.chromatic-pulse",
       "repo": "HereLiesAz/azphalt-chromatic-pulse",
-      "ref": "df42334e36bd7232f33bb8b2f4af5316b32af14e",
+      "ref": "da27f02a6795a5f0e6ba8a1d898f65cf1dafa328",
       "version": "1.0.0",
       "integrity": "sha256-tU6dqqQ/WmXcTpS24VQ2Iuhw+CSDnBBkOY+hf/yRlVU="
     },
     {
       "id": "com.hereliesaz.azphalt.cinematic-glow",
       "repo": "HereLiesAz/azphalt-cinematic-glow",
-      "ref": "f6551dfe5e0054f5e1ca89d86e3ef0a3232e9076",
+      "ref": "794c75ee2ad8da11128dbc5123b45f58360c4b81",
       "version": "1.0.0",
       "integrity": "sha256-l75d53HjUTDqodEnG6+5KavVEgbgKH5JOb8aW1C+6aU="
     },
     {
       "id": "com.hereliesaz.azphalt.cinematic-pan",
       "repo": "HereLiesAz/azphalt-cinematic-pan",
-      "ref": "e7988074dfc2bb04c1fae33b151604c279e1b273",
+      "ref": "be404f278d9c8fe3a32e475d0a7af6719efb2476",
       "version": "1.2.0",
       "integrity": "sha256-yP5gjEIYyVxQddl//M+gp06tCTgHS5dX6gIOx9b5/ls="
     },
     {
       "id": "com.hereliesaz.azphalt.cinematic-rise",
       "repo": "HereLiesAz/azphalt-cinematic-rise",
-      "ref": "79401cf7d9a38488b6a16010694229e0d4dce38d",
+      "ref": "fad266764342f8a129a47164f7bfcc8b2f91384f",
       "version": "1.2.0",
       "integrity": "sha256-Z90Ezb8Sq9S7dW6yAvDFvAjzXNnVEb/EJitTKL/qyoI="
     },
     {
       "id": "com.hereliesaz.azphalt.collision-dodge",
       "repo": "HereLiesAz/azphalt-collision-dodge",
-      "ref": "302b291c539a94699d8601d8dd3e542cbd5c68aa",
+      "ref": "7a77734429b261affd12a7dc66e6c66cce971382",
       "version": "1.0.0",
       "integrity": "sha256-VrewUTsNd8grgGZ9+/Lmt0ZPKV+C8+8eWCm0uBMieTE="
     },
     {
       "id": "com.hereliesaz.azphalt.comic-edge",
       "repo": "HereLiesAz/azphalt-comic-edge",
-      "ref": "5d18379c4936bd30d200fb04a141f81496063879",
+      "ref": "17b569d343868b6a30a036baf23a173b11082a38",
       "version": "1.0.0",
       "integrity": "sha256-0y3RNynVc9OkDbvO53JnCsEAYjExW6DA/BtbPXZKHxg="
     },
     {
       "id": "com.hereliesaz.azphalt.countdown",
       "repo": "HereLiesAz/azphalt-countdown",
-      "ref": "38e3bb071b4a54b07726268c88275d17350d18a5",
+      "ref": "598b96f6945071c846c8fa7cd7bb9cda15fe1fa3",
       "version": "1.0.0",
       "integrity": "sha256-0Ru1/jIlk+EVT4cFPrvXA6VkcVrMEREJSHKPY0pTX50="
     },
     {
       "id": "com.hereliesaz.azphalt.cyber-glitch",
       "repo": "HereLiesAz/azphalt-cyber-glitch",
-      "ref": "b24e5b980be6fdb79c552cd2297501c811d9b5c3",
+      "ref": "2bfa25eed6d585de8fa78888f553a3d6401bf681",
       "version": "1.0.0",
       "integrity": "sha256-z42VS6eRyY2w9lQAcsjI98DeGBOCDsYigtL9cehI3DE="
     },
     {
       "id": "com.hereliesaz.azphalt.depth-hide",
       "repo": "HereLiesAz/azphalt-depth-hide",
-      "ref": "122c37f22beaed9ceba5340a1ad74870fa4414dc",
+      "ref": "d37f8ca52ccab852c6bec90f80b42c533ed78ac5",
       "version": "2.0.0",
       "integrity": "sha256-GHIu9IOvtQ2FWrv6drupO2r0zdSJojj6nLrnrCl5lQ4="
     },
     {
       "id": "com.hereliesaz.azphalt.diarization-box",
       "repo": "HereLiesAz/azphalt-diarization-box",
-      "ref": "9a62801e268d7cd24711320f18367a6a10bd78a3",
+      "ref": "ac67d9ea222a7ecc93a8d39db28004f8a1bdd456",
       "version": "2.0.0",
       "integrity": "sha256-gAyWTdRxsT4iH/UcsRZ5nSVRYArE72k6TXdlcZOHdS4="
     },
     {
       "id": "com.hereliesaz.azphalt.diarization-flip",
       "repo": "HereLiesAz/azphalt-diarization-flip",
-      "ref": "d44cc82472693dfc1d1a1f93f344041008589f03",
+      "ref": "59deba68d8810669c14209ce56d7caef8a7a4f2c",
       "version": "2.0.0",
       "integrity": "sha256-YwJ819Zw1I3ebjsg5G1koiK/Dl9xIq1pApTGA004jtY="
     },
     {
       "id": "com.hereliesaz.azphalt.dreamy-glow",
       "repo": "HereLiesAz/azphalt-dreamy-glow",
-      "ref": "963b16fea254d5d628a8c9062b11ff7ea78e07dd",
+      "ref": "7c2c3518048376cb360fc6c3c9b4354ec7f9945b",
       "version": "1.0.0",
       "integrity": "sha256-/Mp+5/28MdN/LUVXFPFoY7/YCd/9o1Vb9BqipbEMPik="
     },
     {
       "id": "com.hereliesaz.azphalt.duotone",
       "repo": "HereLiesAz/azphalt-duotone",
-      "ref": "f447a6fbd688fe018994748779450d69cfccc3cb",
+      "ref": "294702fb3e1910e0e5a597ac007ab45d14c4405c",
       "version": "1.0.0",
       "integrity": "sha256-gJY3Beb2EuaHOYqEIwG5TX2F9LnIGePLy05vuj9dmaY="
     },
     {
       "id": "com.hereliesaz.azphalt.elastic-drop",
       "repo": "HereLiesAz/azphalt-elastic-drop",
-      "ref": "fdbad490f7a292059fd986c780a054e5a835e4af",
+      "ref": "670c82cf9a715916117f1a469917eadbe7637932",
       "version": "1.2.0",
       "integrity": "sha256-QI8Skbu9RYHp3D6BZ3bWkv+BTIoTplK/Fgrzs9tD7Ds="
     },
     {
       "id": "com.hereliesaz.azphalt.emphasis-stroke",
       "repo": "HereLiesAz/azphalt-emphasis-stroke",
-      "ref": "60a1bcb4510514b8d2f3708624b7e6a3a7602473",
+      "ref": "d315ad07697f29400fde148b44c080544a872c3c",
       "version": "2.0.0",
       "integrity": "sha256-rIdsyKx4SSdmvhCbCKykGV1dW+65tIS2HGLso3JWB8g="
     },
     {
       "id": "com.hereliesaz.azphalt.environment-bleed",
       "repo": "HereLiesAz/azphalt-environment-bleed",
-      "ref": "2de0e1cd783f9c2ca603a6b8e282cd452d5332c5",
+      "ref": "2bf92ab5c1552861979d730519cf9c4896f5ab0a",
       "version": "1.0.0",
       "integrity": "sha256-DNCJ6ltkvCB+fSQQxgBXST5+C/+mJkqP/UZfo402ZxM="
     },
     {
       "id": "com.hereliesaz.azphalt.face-anchor",
       "repo": "HereLiesAz/azphalt-face-anchor",
-      "ref": "94dde077f3a5683b964c9c5f3dc6ff33a2864265",
+      "ref": "1a8fc4650ba08f7976e194cd89366ebc3025aed7",
       "version": "2.0.0",
       "integrity": "sha256-5MbkHzI+n8KmTZle1gpY1bQ5b4lrpWMX080C56bg0xs="
     },
     {
       "id": "com.hereliesaz.azphalt.face-scale",
       "repo": "HereLiesAz/azphalt-face-scale",
-      "ref": "8eb78d7c36b2c4ef7a5c1467560c7256b8f63ece",
+      "ref": "03cb202f5372e9c6ccf60bc22f5bcfab1ef90225",
       "version": "2.0.0",
       "integrity": "sha256-tqKxtl+jytVnt79f6UCfXP5hn5K2cLMkGEM435hKpD8="
     },
     {
       "id": "com.hereliesaz.azphalt.fade-up",
       "repo": "HereLiesAz/azphalt-fade-up",
-      "ref": "618ed6610a13810b0692db82cceb07d8eb5df4e1",
+      "ref": "ba7d9268c5fd3158c2f4e053daefbb139b77e9f8",
       "version": "1.2.0",
       "integrity": "sha256-E6x9ibVlK7hIyWItFD/iyaemky0lDxceMuptwv29iKQ="
     },
     {
       "id": "com.hereliesaz.azphalt.fast-neural-style",
       "repo": "HereLiesAz/azphalt-fast-neural-style",
-      "ref": "6372eebc91be923b50de543353f21a94663e9239",
+      "ref": "ff067a0502eb3f0f818c9d34734e54647575b2f6",
       "version": "1.0.0",
       "integrity": "sha256-3XQ9R8qMnVHHIlq8LNJ3BJko9n+mrDdppPrQA337/LA="
     },
     {
       "id": "com.hereliesaz.azphalt.film-burn",
       "repo": "HereLiesAz/azphalt-film-burn",
-      "ref": "726c7b72682f06481b1ea3d4fc6f8995cb6a49e6",
+      "ref": "2743b5a1c6c7d58f52c1ee526d9a07681bb6e0f4",
       "version": "1.0.0",
       "integrity": "sha256-yQp1jqlJ5EqKgeip1qxcBuxU/UvzKmTKG0WetmzTlLU="
     },
     {
       "id": "com.hereliesaz.azphalt.film-damage",
       "repo": "HereLiesAz/azphalt-film-damage",
-      "ref": "1c5dddd7a6d4ca6fa8401d3fb033714a982d9a80",
+      "ref": "7cae9b962fd233115fed8acdeb70ce233d50c191",
       "version": "1.0.0",
       "integrity": "sha256-ffqGzcIWTqSXzpmjMdSqJ/ZBmrGv1oDSFy3ykUXFMHw="
     },
     {
       "id": "com.hereliesaz.azphalt.floor-reflection",
       "repo": "HereLiesAz/azphalt-floor-reflection",
-      "ref": "7124a87173f1053df0f556bf0a8aa6cf91f8e12d",
+      "ref": "6fdf991d396a170487c79bec31556d34644254f0",
       "version": "1.0.0",
       "integrity": "sha256-Q7VozO+cSi02SkKklBmiX0txRGSu50sfBqJRynmV4SU="
     },
     {
       "id": "com.hereliesaz.azphalt.focus-match",
       "repo": "HereLiesAz/azphalt-focus-match",
-      "ref": "c93f4450ad6f55f5200b5d964313cb2ece19a56b",
+      "ref": "95be4626b4811d9b7294ef964b6f1d2787fe2c53",
       "version": "2.0.0",
       "integrity": "sha256-nroxmGAHWgFDwfTMQ/pwdJVAyXl9KIQc2pzAM5ObCAA="
     },
     {
       "id": "com.hereliesaz.azphalt.frost-glass",
       "repo": "HereLiesAz/azphalt-frost-glass",
-      "ref": "ae4bb4505fc02df7d245037437767310a6c0fca9",
+      "ref": "49a736fc674eaca1778f423735f19a366c2b67c3",
       "version": "1.0.0",
       "integrity": "sha256-sHQZbeQ68Y5+nxgOVi7YLZa+uHXJpjzVO5S1A84BILo="
     },
     {
       "id": "com.hereliesaz.azphalt.gaze-dodge",
       "repo": "HereLiesAz/azphalt-gaze-dodge",
-      "ref": "6346cc5a58fb0b313525dd6266cbd3fd2d3761aa",
+      "ref": "1ea68f5ff3b088c44755b655df8c7fc9a33c3580",
       "version": "2.0.0",
       "integrity": "sha256-1hKwvKyp+oy4/0WbzJxACDSzv0jryFAMtPZXQ2W4kuQ="
     },
     {
       "id": "com.hereliesaz.azphalt.glass-refraction",
       "repo": "HereLiesAz/azphalt-glass-refraction",
-      "ref": "d88cdfaeac35aee56e4ebc503ab61d3dab886eee",
+      "ref": "92a4187fab2f9ec4ceb4db4c12b225c0c8d15466",
       "version": "1.0.0",
       "integrity": "sha256-eRKFgVhahc5W6cZkRkU0huq1ZEuls0QEhpWRqHALOwg="
     },
     {
       "id": "com.hereliesaz.azphalt.glitch-decode",
       "repo": "HereLiesAz/azphalt-glitch-decode",
-      "ref": "8748402afbd3ea01ee726547be3feeb51f043405",
+      "ref": "c4e5ecc435db19ee60ed35c96d60844bac1783d9",
       "version": "1.2.0",
       "integrity": "sha256-b96i7JINrZMC3cBXM/hgZ3bzLvMu008jq5Cz1pOQOSM="
     },
     {
       "id": "com.hereliesaz.azphalt.glitch-slice",
       "repo": "HereLiesAz/azphalt-glitch-slice",
-      "ref": "fcaf9ddaaf5384dc3aee9ef47c3211ad33887c59",
+      "ref": "dd66b9124e08298a72c55a397b98c1787685172a",
       "version": "1.0.0",
       "integrity": "sha256-PlmFzmHYeMmkuSYevOWLMwgr7r5D4TYDNBBrFByENUc="
     },
     {
       "id": "com.hereliesaz.azphalt.gradients",
       "repo": "HereLiesAz/azphalt-gradients",
-      "ref": "59af2b9e2896f3ee9766be4cf188dcec6769a89d",
+      "ref": "ae00fee3b6ae802e25ae25862b08b2d465541981",
       "version": "1.0.0",
       "integrity": "sha256-SP4JnpvI8wHMHHkSwuhoaxCYQtiITU3Goa7Dsjxsvaw="
     },
     {
       "id": "com.hereliesaz.azphalt.grid-guide",
       "repo": "HereLiesAz/azphalt-grid-guide",
-      "ref": "7a969fe0d76cd7e89b9bfdde63f2505cf9794238",
+      "ref": "64a0e4a0be3f98228f0bb926d3cc33bfe3bac017",
       "version": "1.0.0",
       "integrity": "sha256-+tfG+3OZ4eFlnMwGAoyCOGYwaiGRIOZQlbhAZQCYeJw="
     },
     {
       "id": "com.hereliesaz.azphalt.gtcrn",
       "repo": "HereLiesAz/azphalt-gtcrn",
-      "ref": "bc8b8eb2d7e3dce164bab9fbb3578c54aa1dee36",
+      "ref": "b13a8138a760c4d3a7870601c280cf6aa17fa2a9",
       "version": "1.0.0",
       "integrity": "sha256-DFmw6DsQ8PQ02r2qnoBflAgp7ke2gh5aMkBgBjzI3eo="
     },
     {
       "id": "com.hereliesaz.azphalt.halftone",
       "repo": "HereLiesAz/azphalt-halftone",
-      "ref": "893d96dc4d0c24dd7579dac93940a24b8989461b",
+      "ref": "4f9f4a639c3311a6180408da335fc4f541976651",
       "version": "1.0.0",
       "integrity": "sha256-ihY4ZEeUd8Zb0ihUXp/zoqPeuULyPx/agIc5SMpn3/Y="
     },
     {
       "id": "com.hereliesaz.azphalt.hop-in",
       "repo": "HereLiesAz/azphalt-hop-in",
-      "ref": "c0affb5e3ca8f5ccd02b896527dcdcb04b578f6e",
+      "ref": "11edf4ad48d53755124f4132de72573171257ad4",
       "version": "1.2.0",
       "integrity": "sha256-/tHvmt6771FCTHLqf/UTo+1GOvSyKSG72q9atnvKEFY="
     },
     {
       "id": "com.hereliesaz.azphalt.hormozi-pop",
       "repo": "HereLiesAz/azphalt-hormozi-pop",
-      "ref": "419bd872f3adce81aa2317309e90c425a4b7d15e",
+      "ref": "79ab608ec887d734ecd1e59465ceff6bacf3f645",
       "version": "1.2.0",
       "integrity": "sha256-2UoapPaQ2qXii+ySzhylJFJUdZaH0Vt4K6AHR8cbqrU="
     },
     {
       "id": "com.hereliesaz.azphalt.isolate-glow",
       "repo": "HereLiesAz/azphalt-isolate-glow",
-      "ref": "23ff277255f08d354a5691ce81cdde9c4891887a",
+      "ref": "e63bec2de6eec4a1cd9e297c5c59e6e26220a85e",
       "version": "1.0.0",
       "integrity": "sha256-4ryILEvQUj/ETDJV4Ehiz5bhbfeOcULAm8JbMwfr/6o="
     },
     {
       "id": "com.hereliesaz.azphalt.joy-pop",
       "repo": "HereLiesAz/azphalt-joy-pop",
-      "ref": "a5fbc7d7b580a61291f2da6c2bb800b57feb7215",
+      "ref": "b490bf494645b6eb2872720c390d5d2ada3d87de",
       "version": "2.0.0",
       "integrity": "sha256-Ft6DkLLkXtrAqUwK2l/FAD2VTOZOckw1ISS+SgSw+/0="
     },
     {
       "id": "com.hereliesaz.azphalt.kaleidoscope-spin",
       "repo": "HereLiesAz/azphalt-kaleidoscope-spin",
-      "ref": "f8a05a5d2697da78e1401530bbe913bbfdebd09d",
+      "ref": "078a33cb0289cd7c44c740969f318383db2df248",
       "version": "1.0.0",
       "integrity": "sha256-wlXR8RbHmC0w8i/pGDB9Rh9FTJLRotD5BMO9PsQr6ZA="
     },
     {
       "id": "com.hereliesaz.azphalt.karaoke-sweep",
       "repo": "HereLiesAz/azphalt-karaoke-sweep",
-      "ref": "8b536909fa859e0b73d5afe3124b87d45e4194cd",
+      "ref": "425bd41b7cea6f7daf9ef680cd6cc911c6398e78",
       "version": "1.2.0",
       "integrity": "sha256-rGa8OVFkUNg+hOm5N2xyzddfwq0V1I2WzTzTGMrfExA="
     },
     {
       "id": "com.hereliesaz.azphalt.lama",
       "repo": "HereLiesAz/azphalt-lama",
-      "ref": "7b5f5c41957b46cc2eda4bcc40ab1268e48f5d5f",
+      "ref": "06ab1327905defdb0afc1a7226597e2d0c467f2a",
       "version": "1.0.0",
       "integrity": "sha256-7g7Vqb/EtsafFc1mCjXAo5DoS/azTv4s6nsDhxMsV9U="
     },
     {
       "id": "com.hereliesaz.azphalt.lensflare",
       "repo": "HereLiesAz/azphalt-lensflare",
-      "ref": "e136c863ec319c9c8f24b32d9ce07235d76ec54c",
+      "ref": "ad26b53688465f680afd46a558f4eceff3d36801",
       "version": "1.0.0",
       "integrity": "sha256-Krbw3fFyx9gdv3TSrGwNe9GCcA2+ebQrujRpqqEm+uQ="
     },
     {
       "id": "com.hereliesaz.azphalt.light-leak-sweep",
       "repo": "HereLiesAz/azphalt-light-leak-sweep",
-      "ref": "da00e6e79a6ac6acb2f790a431a6e8b82cfcfe1c",
+      "ref": "ffb72fba507d4e9ecc022ab89b906811507114b4",
       "version": "1.0.0",
       "integrity": "sha256-SLaZJYjevxMu7oFdhYn8bZKxWUT32bpxIxIXCBfmekU="
     },
     {
       "id": "com.hereliesaz.azphalt.liquid-chrome",
       "repo": "HereLiesAz/azphalt-liquid-chrome",
-      "ref": "78f53178b45b5134725f0aa84f168aff82cd761c",
+      "ref": "e515b5b2b8d0dff63a94d90955c629eb2763572c",
       "version": "1.0.0",
       "integrity": "sha256-e7OzesYLsprlWozCWr02Z+OxZPfy4j/lZXJP5O7FfVU="
     },
     {
       "id": "com.hereliesaz.azphalt.loudness-color",
       "repo": "HereLiesAz/azphalt-loudness-color",
-      "ref": "3168b0d0b6212f56f2f3493ce3e5bc98f454fb06",
+      "ref": "a6a0f78e79b60d8167175f0ab20a7c4426b5172a",
       "version": "2.0.0",
       "integrity": "sha256-CEu95Xs/CQJt31iqp7EwAHyXpx5z4GhScpDc7cnzkzc="
     },
     {
       "id": "com.hereliesaz.azphalt.midas",
       "repo": "HereLiesAz/azphalt-midas",
-      "ref": "a4fab9d7663f382e8382917ab32b1e4d533b57a8",
+      "ref": "917a7958abb96bbb58fcafa594dd1fb2753144f1",
       "version": "1.0.1",
       "integrity": "sha256-15pJJwRNATWMAwOmdV/hd5mBYvDMvsLeYO3daS0xW3k="
     },
     {
       "id": "com.hereliesaz.azphalt.mirnet",
       "repo": "HereLiesAz/azphalt-mirnet",
-      "ref": "2d10dc326ab5d4bafb2f123f9596a3f1da6d7db9",
+      "ref": "aaf55eb3bf3465f568402e4fe0eded7366781e20",
       "version": "1.0.0",
       "integrity": "sha256-sePePy840JEtnbxoFnXMjh14UhsPxCqSXs1/j43qyLQ="
     },
     {
       "id": "com.hereliesaz.azphalt.mobilefacenet",
       "repo": "HereLiesAz/azphalt-mobilefacenet",
-      "ref": "3de45a813bcf6b57f95e42cb390b71f36c9ff273",
+      "ref": "a86032d2c380331bc209460a01e3a8b3aa673d8d",
       "version": "1.0.0",
       "integrity": "sha256-RDcXH5UF4YQF8FFv46H58LSqdPca3V/K1pdgFaisRBw="
     },
     {
       "id": "com.hereliesaz.azphalt.mobilenet",
       "repo": "HereLiesAz/azphalt-mobilenet",
-      "ref": "37a9ed10f2442d6e8fbeaa6bd85bf3642e3525f2",
+      "ref": "42c391566d36e6d3fe6c863235f3af36ce464cc2",
       "version": "1.0.0",
       "integrity": "sha256-Zq/RqKV5p31y729GD+GKQZvamq6Od9WYOMMrszkm9is="
     },
     {
       "id": "com.hereliesaz.azphalt.moondream",
       "repo": "HereLiesAz/azphalt-moondream",
-      "ref": "758b0c8f69ad4b1013504060dcfe984007282110",
+      "ref": "73f4383e866380b7129cf4fb6727c546f2c50411",
       "version": "1.0.0",
       "integrity": "sha256-stzzIiwrapd/IyoEU20zIcu7PDH25qPnucn1S6s6Vro="
     },
     {
       "id": "com.hereliesaz.azphalt.motion-blur",
       "repo": "HereLiesAz/azphalt-motion-blur",
-      "ref": "c56198515dff341dab1342ce0ac0b31b5321a607",
+      "ref": "29629c755fa2616f055832f94d826f21ea45a726",
       "version": "1.0.0",
       "integrity": "sha256-Yeqo7/6J0oDaVI9v+4hqe5Xve4dCDnX22cjprIju8mM="
     },
     {
       "id": "com.hereliesaz.azphalt.motion-tracking",
       "repo": "HereLiesAz/azphalt-motion-tracking",
-      "ref": "7ab4c269706438599850219278b6e739257b06c4",
+      "ref": "4842190207af204271e1b5bbad5b343eba1810b1",
       "version": "1.0.0",
       "integrity": "sha256-0OzBqVMCO0ZaxK4UsjLVwyO6V+oRcH0gAD8/w8tUmJE="
     },
     {
       "id": "com.hereliesaz.azphalt.motion-wind-warp",
       "repo": "HereLiesAz/azphalt-motion-wind-warp",
-      "ref": "fb6bf23baecf4e21f9b6769dbce9bd65b7b7a818",
+      "ref": "c9d6c0bc65a0d69062d26772f0f66ff122b44113",
       "version": "1.0.0",
       "integrity": "sha256-dh2cA9Uo5vQyxuUxCd3/BLqd5Z+cmjxLe4cCl94B/Rw="
     },
     {
       "id": "com.hereliesaz.azphalt.neon-pulse",
       "repo": "HereLiesAz/azphalt-neon-pulse",
-      "ref": "c6c89b788d66fc9c666a1d38dcd730c5f4bfd290",
+      "ref": "4f0a3841aa22fa55e6b67459c57f169f3c96fa7e",
       "version": "1.2.0",
       "integrity": "sha256-S422h8mqUBQpGl4xvIBYgaZkGvAd7OXjU4S6OuBouhg="
     },
     {
       "id": "com.hereliesaz.azphalt.neon-rim-pulse",
       "repo": "HereLiesAz/azphalt-neon-rim-pulse",
-      "ref": "044e26574205e90d4f01e7cb3847a12d61ef1a60",
+      "ref": "df0ccfcda15c67de36cbe296245287b69f356533",
       "version": "1.0.0",
       "integrity": "sha256-4u+W+cg1yfPoeKEPp8Ac8d8KhSYplOGUO/TvDFZ3BDc="
     },
     {
       "id": "com.hereliesaz.azphalt.noise",
       "repo": "HereLiesAz/azphalt-noise",
-      "ref": "f5b1b7bf1dff198bf5fca735db498a4117d4c302",
+      "ref": "d55a1f6a29def28f8b3f7dc0c18fa197112b3064",
       "version": "1.0.0",
       "integrity": "sha256-1lmLNWVXEn38DybE/8w86S4KbyN4mFj9/TrFWhNcn58="
     },
     {
       "id": "com.hereliesaz.azphalt.object-tracking",
       "repo": "HereLiesAz/azphalt-object-tracking",
-      "ref": "c6b418026740615321e0d863163b96f77963681c",
+      "ref": "60421bd1b01164161750d065229ac1ceaf47f085",
       "version": "1.0.0",
       "integrity": "sha256-Q80keWJBLIjW/tJYRmNfHKxsZLF4KZTQermiuZ86SAA="
     },
     {
       "id": "com.hereliesaz.azphalt.optical-timeramp",
       "repo": "HereLiesAz/azphalt-.optical-timeramp",
-      "ref": "08dc5118078b55a4fa30d20f1aada8c4e0423287",
+      "ref": "454316354df795ba36006a34e163d53a9130d3e2",
       "version": "1.0.0",
       "integrity": "sha256-JDYASlYPK0BBkoTaKEF6KanQLoZ0m0j/XlWswkll7E4="
     },
     {
       "id": "com.hereliesaz.azphalt.page-curl",
       "repo": "HereLiesAz/azphalt-page-curl",
-      "ref": "1400d348b573e89dbf31eb9040a468a68c1c56b3",
+      "ref": "fe3880a8e324f973eb677f2acd970e07557d3bc6",
       "version": "1.0.0",
       "integrity": "sha256-KPNCIspytXxoPhlZbSZ6kwBbNBv5XbkBaqfwUj5F49M="
     },
     {
       "id": "com.hereliesaz.azphalt.parallax-depth",
       "repo": "HereLiesAz/azphalt-parallax-depth",
-      "ref": "a5aaf294ca1ce5804e121d8d7fb070ad628dfe4d",
+      "ref": "89177f98eb40f80b11f4c1f9a713b2a406a596af",
       "version": "1.0.0",
       "integrity": "sha256-LbFl3AUQ0t6LU94hm4hUsV0FFup6bC/1/eBesx9ChZw="
     },
     {
       "id": "com.hereliesaz.azphalt.particle-shatter",
       "repo": "HereLiesAz/azphalt-particle-shatter",
-      "ref": "474c019e402ce8f92920af8328825e406e15cf3a",
+      "ref": "de1b41194878903abd53dc7e70632fb256c9a8ee",
       "version": "1.0.0",
       "integrity": "sha256-X39iUuAspKNabLi62+GlqOU0n18shBcRm4bmNaH6q48="
     },
     {
       "id": "com.hereliesaz.azphalt.particles",
       "repo": "HereLiesAz/azphalt-particles",
-      "ref": "dff9f44314eb85bce9eff57f7eeff029eac147c3",
+      "ref": "d08c1425afd335b99a9bb60188c4d138bec0a562",
       "version": "1.0.0",
       "integrity": "sha256-rA5I7/L5pIFC/WwOhaxNSDqsWh4n4hl3haIIA5bsQiA="
     },
     {
       "id": "com.hereliesaz.azphalt.pip",
       "repo": "HereLiesAz/azphalt-pip",
-      "ref": "c1e57ccbe085ec2ba595f6fb286c942b7bd28c55",
+      "ref": "65aa3f03fed9d6cbce09ec91f342055bb123e3f3",
       "version": "1.0.0",
       "integrity": "sha256-x5cBg3yuq7Nqx795iAL2ZWgiGzXdNo0FaXio81OUS58="
     },
     {
       "id": "com.hereliesaz.azphalt.piper-en",
       "repo": "HereLiesAz/azphalt-piper-en",
-      "ref": "42ce1db4d68ff906363e782df538b32f85547245",
+      "ref": "18f8654d4715ec18a0ef893a11467695ea241c0d",
       "version": "1.0.0",
       "integrity": "sha256-PvLhfHnMzU0nRsTCuTEZvlpuX6YNiU/rviSQQgFYBYs="
     },
     {
       "id": "com.hereliesaz.azphalt.pitch-rotation",
       "repo": "HereLiesAz/azphalt-pitch-rotation",
-      "ref": "f17c628898b4bcbf6117295e19a5915fe710bbff",
+      "ref": "672406331d1e7bd85aa3ac4d383eabc10c85b5a8",
       "version": "2.0.0",
       "integrity": "sha256-iZ5Q+ZpjY85tsgidUybU/GCbKQzmr3DRjQRRNm3md3s="
     },
     {
       "id": "com.hereliesaz.azphalt.pitch-tracker",
       "repo": "HereLiesAz/azphalt-pitch-tracker",
-      "ref": "bd69be2f8346df2e987da0870fd478dd2b9939f1",
+      "ref": "26f9b967711a92b0e342a5b6fb275f0bf07ca3cc",
       "version": "2.0.0",
       "integrity": "sha256-0+zqbwvtYArtjG0gtiDBK976VjNnpfaOPSBwCXuCL4g="
     },
     {
       "id": "com.hereliesaz.azphalt.planar-tracking",
       "repo": "HereLiesAz/azphalt-planar-tracking",
-      "ref": "810e5485f59efed10bb686cc9394b2ef2f199f6f",
+      "ref": "51b5486884a627ccc9b3034b82766ac8e1b33129",
       "version": "1.0.0",
       "integrity": "sha256-HAndTAbGBxvvmtmnj/R6FnfLzNX/+jsvBS2RJedSyh8="
     },
     {
       "id": "com.hereliesaz.azphalt.pop-in",
       "repo": "HereLiesAz/azphalt-pop-in",
-      "ref": "0cc6149f82f892dfdae6e21746adb2637c940cb4",
+      "ref": "ac20cd09e288ec234594429c72648bc0b14c57cf",
       "version": "1.2.0",
       "integrity": "sha256-R7MhvU/FiyhGGWRhcOAt/H7iBIxp5jt4XA8eLI4ZeyU="
     },
     {
       "id": "com.hereliesaz.azphalt.prism-flare",
       "repo": "HereLiesAz/azphalt-prism-flare",
-      "ref": "58765260c03ba4347d2bea9323e8354db99a05b9",
+      "ref": "db9f25b2ca03b5903d865c909e8adb4e2717489d",
       "version": "1.0.0",
       "integrity": "sha256-cXLOI0oYgud0UXvHP5yScYeaxZKkZHBWPbRBLeHAs4g="
     },
     {
       "id": "com.hereliesaz.azphalt.pyannote-segmentation",
       "repo": "HereLiesAz/azphalt-pyannote-segmentation",
-      "ref": "52292d937f43317f0d4af632b0e85a1902c1eed3",
+      "ref": "45e6c0831359f6307d196157f4bc00d136d48508",
       "version": "1.0.0",
       "integrity": "sha256-W3k7oXt96lqaQKVVC4v8zpx/77srIFh8VJmtB9WtmPE="
     },
     {
       "id": "com.hereliesaz.azphalt.real-esrgan",
       "repo": "HereLiesAz/azphalt-real-esrgan",
-      "ref": "546d51600d8b76b52728a932687f486fbbd57965",
+      "ref": "9404a096beceb2eebd9224fba5dae1fd75fd00ef",
       "version": "1.0.0",
       "integrity": "sha256-++xdtRoftL0Bmsh5aPTaj8+AwtKBIN7f2nyXHjnH/e0="
     },
     {
       "id": "com.hereliesaz.azphalt.rotate-snap",
       "repo": "HereLiesAz/azphalt-rotate-snap",
-      "ref": "d1e09d6afd5285ef420ed409c83553ffa8d7c3dd",
+      "ref": "bf73ca62a75ee3a4a68d9af7ca0d63853b18d8da",
       "version": "1.2.0",
       "integrity": "sha256-hbRvdxpE0seSZ1R5Ik1Oy4git/EmUCFJDzceoGdHgOA="
     },
     {
       "id": "com.hereliesaz.azphalt.rsvp-delivery",
       "repo": "HereLiesAz/azphalt-rsvp-delivery",
-      "ref": "b0df640f1e89b97f469605ea4e4074c8eb6e4b4e",
+      "ref": "98d7e4fd8275da5f2fff52e562e99773044b59f2",
       "version": "1.2.0",
       "integrity": "sha256-1OO8/CFg5MfHRvpUmYoG2DCeIf6sBhzRwemepTeEE+Y="
     },
     {
       "id": "com.hereliesaz.azphalt.scale-stagger",
       "repo": "HereLiesAz/azphalt-scale-stagger",
-      "ref": "5e73774215e79c6a965acce968904e45d62aaef3",
+      "ref": "ca345c4a2b607e13810e46922648db6f831fc376",
       "version": "1.2.0",
       "integrity": "sha256-cVpg7dHqdbF9Qf8g7MJ+94tsr4MtVUozdcRbuHVt7UQ="
     },
     {
       "id": "com.hereliesaz.azphalt.scene-lit-shadow",
       "repo": "HereLiesAz/azphalt-scene-lit-shadow",
-      "ref": "656e3684c6862ddb94f135fb77a42fb7040dd6d7",
+      "ref": "c6e224ab5dfc3155bdf191fe2cace343a922ed26",
       "version": "1.0.0",
       "integrity": "sha256-VTc5ZDLDrnHHBPq0Kam6OTCUTRYMSWlQ4G8uBnpmXZM="
     },
     {
       "id": "com.hereliesaz.azphalt.selfie-segmentation",
       "repo": "HereLiesAz/azphalt-selfie-segmentation",
-      "ref": "15ecb4f4ef3bb48f0439fbef90b671f06f3d7960",
+      "ref": "6eca3fa98882727e5d6a07ede212f053048f3a4f",
       "version": "1.0.0",
       "integrity": "sha256-lynlvB6loBq5no5p4muB+1YaYccxpLIFmqJWA8132Ek="
     },
     {
       "id": "com.hereliesaz.azphalt.sentiment-hue",
       "repo": "HereLiesAz/azphalt-sentiment-hue",
-      "ref": "bf4a72eb5cac3c1cfd9744f070f32ba883f36c2d",
+      "ref": "94584cae478602e9f08dd9c9da27fbb85813f999",
       "version": "2.0.0",
       "integrity": "sha256-Gd4KW+tq4Ez9wCNwnPLphvEFGs19sUc/h0q3P2M7v1o="
     },
     {
       "id": "com.hereliesaz.azphalt.slide-right",
       "repo": "HereLiesAz/azphalt-slide-right",
-      "ref": "395104e22129d7876653ef3173e0de0fcad3b98c",
+      "ref": "ffbb6f8204131c7cab1ceaeda3d4121422eac16f",
       "version": "1.2.0",
       "integrity": "sha256-uTMxrpdbsr37wjxspXuWMw/qke7BiqucTOCIhl5jrd4="
     },
     {
       "id": "com.hereliesaz.azphalt.slump-disappointment",
       "repo": "HereLiesAz/azphalt-slump-disappointment",
-      "ref": "14b24b44bf99389a23263e1c9d44385cf227af0f",
+      "ref": "a81ab82113c56217d1ca893f761e1e667d2d6f7b",
       "version": "1.2.0",
       "integrity": "sha256-qtEKgnQhsbSmutjs5JpG8u0PS/7o0pQAB7x3pW21kHI="
     },
     {
       "id": "com.hereliesaz.azphalt.smpte",
       "repo": "HereLiesAz/azphalt-smpte",
-      "ref": "a4a0fdd79a60adae37b88f903332cbff9ff8fca7",
+      "ref": "e77eb99886e5c7874a7136e28c686f84210779f8",
       "version": "1.0.0",
       "integrity": "sha256-0nVLEjvBRy6nKYp+c/icL96QJpv7L0WbSpaoZjj+VL8="
     },
     {
       "id": "com.hereliesaz.azphalt.solid",
       "repo": "HereLiesAz/azphalt-solid",
-      "ref": "5ec465ac87ba24d9220f1243e7408a0a3001f3a6",
+      "ref": "aeba83189fb9700539f7c534417975b3b0f03ca5",
       "version": "1.0.0",
       "integrity": "sha256-xABDV7Ll1Az2lKEqXERJi9aZ2QWteyZL7Wr4RaB940c="
     },
     {
       "id": "com.hereliesaz.azphalt.speaker-drop",
       "repo": "HereLiesAz/azphalt-speaker-drop",
-      "ref": "4154154fd58c66af26ea25d1fc8817a57e45e1ef",
+      "ref": "e8ed4f44712371f1cee074a12364b7012b120b43",
       "version": "2.0.0",
       "integrity": "sha256-yGEbI6EX5bpOyYuHNZsEmFc3yMdWP94IQ3LRlyUYDwo="
     },
     {
       "id": "com.hereliesaz.azphalt.speaker-pan",
       "repo": "HereLiesAz/azphalt-speaker-pan",
-      "ref": "a75d39caa746a8130d9963d46a13f6cd8d4d6727",
+      "ref": "6598158ba00fcd62011b30e5ccb26a41c82f8c09",
       "version": "2.0.0",
       "integrity": "sha256-2ieNngBzw5u3NhhD6flzEDsk6QnscFqcP5HpZc7tD7Y="
     },
     {
       "id": "com.hereliesaz.azphalt.speed-blur",
       "repo": "HereLiesAz/azphalt-speed-blur",
-      "ref": "6f7b9115872348c90270b89872e4b4b15eeb9d85",
+      "ref": "a6c502bd9bd5532558d49d7201ab2a3b3d299023",
       "version": "2.0.0",
       "integrity": "sha256-GHep06W4WxTCB4BB/+eKGZveUgsDm40lRXUmkpzHeVA="
     },
     {
       "id": "com.hereliesaz.azphalt.spotlights",
       "repo": "HereLiesAz/azphalt-spotlights",
-      "ref": "ed25a2b383c253fc0e7762e0f67e85f63585b26a",
+      "ref": "95415cbe1497bc0362d206a548e0e12b36107c34",
       "version": "1.0.0",
       "integrity": "sha256-noOkWFRXSkSZREsPDy5EbmuvXRXHH93efzHkKnLHRcw="
     },
     {
       "id": "com.hereliesaz.azphalt.stabilize-actioncam",
       "repo": "HereLiesAz/azphalt-stabilize-actioncam",
-      "ref": "784cb29a29697be41f131352e99a64dd9846cc74",
+      "ref": "bfacd9308118ee31c6cf4882221a284bf0fd839d",
       "version": "1.0.0",
       "integrity": "sha256-qUooof3satYbrsrVDo8wkVf5zM5YSO2dJaG5oIxm8e0="
     },
     {
       "id": "com.hereliesaz.azphalt.stabilizer",
       "repo": "HereLiesAz/azphalt-stabilizer",
-      "ref": "5f301ac581e7fa20d1df9d8f3d8687a207ff9648",
+      "ref": "79c0565005d97c9afd5075ce2423d1b246ef9939",
       "version": "1.0.0",
       "integrity": "sha256-xm81gIx8Jd3RqUx4Ppkes4ttOmNEsp0xrlQc0rL5Vzg="
     },
     {
       "id": "com.hereliesaz.azphalt.stencil-layers",
       "repo": "HereLiesAz/azphalt-stencil-layers",
-      "ref": "91d0e246bd5d5eb542e12df813248de9756f341a",
+      "ref": "04dc5bb2f01c974a3c1a89e369dc86e683f3d0d7",
       "version": "1.0.0",
       "integrity": "sha256-7r4pAbvksokmv2u2Kdd92aaHr0vTS2ecoeohWwDYHR8="
     },
     {
       "id": "com.hereliesaz.azphalt.subject-orbit",
       "repo": "HereLiesAz/azphalt-subject-orbit",
-      "ref": "c348cc2c392b4621a73a1a303f66e3b65a017d23",
+      "ref": "07b38a621953aea9e68b5ffa5ab582faddb86bff",
       "version": "1.0.0",
       "integrity": "sha256-2oaDENd20dQbO80OPBjLcNYLm6KKH8Sg+dSMoHOvOYc="
     },
     {
       "id": "com.hereliesaz.azphalt.subject-track",
       "repo": "HereLiesAz/azphalt-subject-track",
-      "ref": "80dc5623f80499b373db1b91249767f4cca5df10",
+      "ref": "dac48fda05f0991b408009b5cbba0ebcce8dbcd8",
       "version": "2.0.0",
       "integrity": "sha256-NDwY+HUsyIfUZ0jh0iFtM8xa6K1BIQBEGgmByhcbYr4="
     },
     {
       "id": "com.hereliesaz.azphalt.terrain-puddle",
       "repo": "HereLiesAz/azphalt-terrain-puddle",
-      "ref": "7c11cc24d3a6b389359240e22ecadc74d6f1cf60",
+      "ref": "4de7bbd3866d4aff3c8211b9097036d771dd438b",
       "version": "1.0.0",
       "integrity": "sha256-xmIKvDJfg1pokVNgBBbIQPXmHNLdmMmDzkmr+jLTr10="
     },
     {
       "id": "com.hereliesaz.azphalt.timecode",
       "repo": "HereLiesAz/azphalt-timecode",
-      "ref": "40ccaec2fdb3f3dfb2d54f1ca158e801619ffdf8",
+      "ref": "cdb6abe4870524c1310a54103e0096ce7fc6ba37",
       "version": "1.0.0",
       "integrity": "sha256-0GJsbpF0rjkD5mxXZPs0HUGi01rGq9RW53c50WpNfEA="
     },
     {
       "id": "com.hereliesaz.azphalt.tremble-arousal",
       "repo": "HereLiesAz/azphalt-tremble-arousal",
-      "ref": "291a8a457243f31df0e31206a30a5e561e2383b8",
+      "ref": "f6a0f6222ea4d47ba1a3be4009cb74ba9ae81dde",
       "version": "1.2.0",
       "integrity": "sha256-J3wwTnj8atnG3qXDfxxI1j5QW93Qqz+NjkSjGFJDHuw="
     },
     {
       "id": "com.hereliesaz.azphalt.tripod-stabilizer",
       "repo": "HereLiesAz/azphalt-tripod-stabilizer",
-      "ref": "1df725875f9f4d3688194ce2e2c533e6b8d09a55",
+      "ref": "63234db65020e193f23a72ffd3b04b521e556487",
       "version": "1.0.0",
       "integrity": "sha256-cPwPzbLB4O9jz0yGzAFTjwg1rtaByp2ys4UeURgWCy4="
     },
     {
       "id": "com.hereliesaz.azphalt.typewriter",
       "repo": "HereLiesAz/azphalt-typewriter",
-      "ref": "589340c43452675b8c669ec1dac0cdd092125e65",
+      "ref": "452a12520b89b66c60aac05122b068972c9e19de",
       "version": "1.2.0",
       "integrity": "sha256-2MJvmSqHgCwapj2i52ERVabDji6IB4rfJF4S/shjHto="
     },
     {
       "id": "com.hereliesaz.azphalt.typewriter-cursor",
       "repo": "HereLiesAz/azphalt-typewriter-cursor",
-      "ref": "9b22456498c4bed302e9ec1fe68d37438779ca00",
+      "ref": "2b93ff865d2f6bbd46b4817aa3127baf36f84de5",
       "version": "1.2.0",
       "integrity": "sha256-YIMfxchLFoZztVXUaWa2uqAtYl3p4t/qwekY3vcpF7w="
     },
     {
       "id": "com.hereliesaz.azphalt.ultraface",
       "repo": "HereLiesAz/azphalt-ultraface",
-      "ref": "11d9178e0daa9964c646b4d21a794f296ca9c1c0",
+      "ref": "6ff077d76334b21fde3091c71566ce1f465e037e",
       "version": "1.0.0",
       "integrity": "sha256-H9l0NLLEP54H3WZLgQMe9l/cHGLvyTPSJBQpaunyitQ="
     },
     {
       "id": "com.hereliesaz.azphalt.vhs-retro",
       "repo": "HereLiesAz/azphalt-vhs-retro",
-      "ref": "cade7354864d5fb7da8298787a2ff483ae6aee22",
+      "ref": "23a17905e4547a5316a843c8e216f6774c68402b",
       "version": "1.0.0",
       "integrity": "sha256-1NmE/fUh676k5+4dRbRBiS6kvXEdyTLygvR8mecR6D0="
     },
     {
       "id": "com.hereliesaz.azphalt.vintage-grain-halation",
       "repo": "HereLiesAz/azphalt-vintage-grain-halation",
-      "ref": "917d861dddd7e3751d25eafb68f9f7cd11b373b2",
+      "ref": "783d2f9f1211ef27d243301cfcb55ec3da353827",
       "version": "1.0.0",
       "integrity": "sha256-TMtOFCmSWAhSP+Zb4ZT2c3vgmmBCm2DiZkVi5ZcN+OU="
     },
     {
       "id": "com.hereliesaz.azphalt.volume-bulge",
       "repo": "HereLiesAz/azphalt-volume-bulge",
-      "ref": "36589b007bf16354d3086a13673fda709fd1a57a",
+      "ref": "979359cf060de8f2b9bf141da4a3d8793f3681a5",
       "version": "2.0.0",
       "integrity": "sha256-Z5jxdMM+XGt6PdH75tOGcSfOsSF2ioJNXyBHYuf1FLk="
     },
     {
       "id": "com.hereliesaz.azphalt.warpflow",
       "repo": "HereLiesAz/azphalt-warpflow",
-      "ref": "fbe76e30a7ffb17a46a15a3697994d8b5e1309be",
+      "ref": "319ff447e723c821eb07c4d5794e393509469697",
       "version": "1.0.0",
       "integrity": "sha256-hjpA6KXEvls0rPdtsd/0udWWoIPojjBy2FHa7lEhieg="
     },
     {
       "id": "com.hereliesaz.azphalt.wespeaker",
       "repo": "HereLiesAz/azphalt-wespeaker",
-      "ref": "586fa289583d97f8778d8d7f436cf9f0426786ce",
+      "ref": "e69880a65184afb5a6a4aca444b879e9bb17beaa",
       "version": "1.0.0",
       "integrity": "sha256-OjG9WJV25l78lCGtzCywzUHRA5kIqO9IJ3sakeezxVk="
     },
     {
       "id": "com.hereliesaz.azphalt.whisper",
       "repo": "HereLiesAz/azphalt-whisper",
-      "ref": "3cf481d3bfdb526f8d00346d8f1f15765e176308",
+      "ref": "c99f5521c18f06424727e68f6c9ed6d06864fa39",
       "version": "1.1.0",
       "integrity": "sha256-5MqNVmgafduSR+0Zcqma/L5yYnE8+WCqSUousSuAaLM="
     },
     {
       "id": "com.hereliesaz.azphalt.whisper-blur",
       "repo": "HereLiesAz/azphalt-whisper-blur",
-      "ref": "dae8f32973e75bf8e3f8522794d697171ac88696",
+      "ref": "b4c93fff419ff98080f85230726489b473ffc6db",
       "version": "2.0.0",
       "integrity": "sha256-+txxQlXPAECiDhBQ1K0XqCpyJORv3ufz2xZYHJ++Yms="
     },
     {
       "id": "com.hereliesaz.azphalt.word-stagger",
       "repo": "HereLiesAz/azphalt-word-stagger",
-      "ref": "49d46db820a19ed216a469c70962dff68676c3c8",
+      "ref": "320b420a2941df4cfa26cb857d2552ebec9dd662",
       "version": "1.2.0",
       "integrity": "sha256-PhWMkAyuqz5QNZUNT9yVfdVNPFSxqPyaERvzKnakbuw="
     },
     {
       "id": "com.hereliesaz.azphalt.yamnet",
       "repo": "HereLiesAz/azphalt-yamnet",
-      "ref": "b044d7b8e9fee8b5e4531e3609cb71fb80636590",
+      "ref": "0834ef62207f32b9b55bdb8f0ad66a0986627f03",
       "version": "1.0.0",
       "integrity": "sha256-LJVBPzM24lXGde5LnRftVto4hrhD54zLcMDJRtrpRTA="
     },
     {
       "id": "com.hereliesaz.azphalt.yell-shake",
       "repo": "HereLiesAz/azphalt-yell-shake",
-      "ref": "5a635087aee834a70c1221deae48e6c0a7f68536",
+      "ref": "d4f9d0bcd6e624b330f14673bfd5aed95754a6bd",
       "version": "2.0.0",
       "integrity": "sha256-Az0kJSOZe7iXfgcF+LyplgbpR8OU5ViaOqvYJ9maiOw="
     },
     {
       "id": "com.hereliesaz.azphalt.zdepth",
       "repo": "HereLiesAz/azphalt-zdepth",
-      "ref": "5d944e9721d72431a7eea86761deba29958d804d",
+      "ref": "b59dd5a6c780213c7f646b48356f8b287fc6efc1",
       "version": "1.0.0",
       "integrity": "sha256-TggoREhLi51okFKfv2HESk++s8iNhM88WKjy0RloFkU="
     },
     {
       "id": "com.hereliesaz.azphalt.zoom-punch",
       "repo": "HereLiesAz/azphalt-zoom-punch",
-      "ref": "89178fef3f69591e02564247e77e4536d0c8d6db",
+      "ref": "219e2ce83e5442f37f6745c3e8973242badebdf2",
       "version": "1.0.0",
       "integrity": "sha256-7OLGpAiolFisgzKZvuJJ74G+4bRms5vaxAmHhmvJxaQ="
     }
