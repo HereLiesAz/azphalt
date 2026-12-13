@@ -30,7 +30,7 @@
       "name": "3D Protrusion",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-3d-protrusion",
-      "ref": "6b257050b2489a4dd567df5086cdc5d0bf7aa699",
+      "ref": "32488abf8423145792ee2e625ac045a67e3ecf32",
       "integrity": "sha256-DIR24Z5iOngdaERffo3BiW+WrlQBmN+UQJAKCHLTtwA=",
       "file": "com.hereliesaz.azphalt.3d-protrusion-1.0.0.azp",
       "bytes": 1468
@@ -41,7 +41,7 @@
       "name": "3D Word Flip",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-3d-word-flip",
-      "ref": "0713c5a1e7746fb52f6dcea9a8b01ed102aba504",
+      "ref": "c033b61f125dc2ac4cd06dfa4e96594bbd07f66a",
       "integrity": "sha256-ju7HAegzcMJqXc1CcYR3MhVVMVu7FCbRqtIw0LwBVOk=",
       "file": "com.hereliesaz.azphalt.3d-word-flip-1.2.0.azp",
       "bytes": 1411
@@ -52,7 +52,7 @@
       "name": "Action Glitch",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-action-glitch",
-      "ref": "c0d9972f4558d79d969da9e82898ed429be7b3f0",
+      "ref": "f56929fde77c93a62d1406c4dbb90d6a2fe782de",
       "integrity": "sha256-JIXSc89Mex7dls1v+NbBfzkBP7eVUFsp4RNVxOY+dxg=",
       "file": "com.hereliesaz.azphalt.action-glitch-2.0.0.azp",
       "bytes": 1446
@@ -1372,7 +1372,7 @@
       "name": "Optical Flow Time Ramp",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-.optical-timeramp",
-      "ref": "454316354df795ba36006a34e163d53a9130d3e2",
+      "ref": "4ef49c49e9cce40a549b14dbbf3a9a50b88ac80f",
       "integrity": "sha256-JDYASlYPK0BBkoTaKEF6KanQLoZ0m0j/XlWswkll7E4=",
       "file": "com.hereliesaz.azphalt.optical-timeramp-1.0.0.azp",
       "bytes": 1392
