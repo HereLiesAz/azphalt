@@ -10,10 +10,17 @@
 //     --history FILE       JSON array of earlier choices (see select.mjs); those pairs count as observed and are penalized
 //     --swow [DIR]         append swow_hops and swow_cost columns (association-graph distance; higher cost = more remote)
 //     --remote-weight W    add W x remoteness (cost scaled 0..1 between the 10th and 90th percentile of the tension's candidates) to novelty; default 0
+//     (default)            after the ranked rows, a line "#evidence" and one JSON object per ranked pair: observed research evidence from the bundled graphs
+//                          (src/secondary.mjs). The ranked rows are exactly what they are without it
+//     --no-secondary       leave the evidence section out
+//     --secondary DIR      read evidence from this directory instead of the bundled graphs
+//     --secondary-json FILE  also write the evidence to this file
+//     --secondary-limit N  evidence items per field (default 5)
 //   --prompt MODE ANCHOR REMOTE "bridge1|bridge2" [DEVICE] [--norms FILE] [--idiom-min X]  ->  synthesis prompt plus reference blocks
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { rankAssociations, synthesisPromptWithContext, parseConceptRows, AssociationIndex, WordVectorIndex } from '../engine/index.mjs';
-import { dataText, dataPath } from '../src/data.mjs';
+import { dataText, dataPath, evidenceDir } from '../src/data.mjs';
+import { SecondaryGraph, termsFor } from '../src/secondary.mjs';
 
 const MODES = ['PROBLEM_SOLVING', 'RHETORICAL_REFRAME', 'CREATIVE_WRITING', 'IMAGE_PREMISE'];
 const lines = (body) => body.split('\n').filter((l) => l && !l.startsWith('#'));
@@ -89,7 +96,13 @@ if (promptAt > 0) {
   });
   const embeddings = [...supplied];
   if (flag('--no-vectors') < 0) {  // on by default; --vectors is accepted and does nothing
-    const bundled = lines(dataText('vectors/vectors.tsv')).filter((l) => known.has(l.split('\t')[0]) && !suppliedIds.has(l.split('\t')[0]));
+    let bundled = lines(dataText('vectors/vectors.tsv')).filter((l) => known.has(l.split('\t')[0]) && !suppliedIds.has(l.split('\t')[0]));
+    // Supplied vectors of another dimension cannot be compared with the bundled ones; use the supplied set alone.
+    const dim = (row) => row.split('\t')[1].split(',').length;
+    if (bundled.length && supplied.some((e) => dim(e) !== dim(bundled[0]))) {
+      console.error('otherwise rank: supplied embeddings differ in dimension from the bundled vectors; not appending bundled vectors');
+      bundled = [];
+    }
     embeddings.push(...bundled);
     const concepts_ = new Set(rows.filter((r) => r.split('\t')[1] !== 'MECHANISM_BRIDGE').map((r) => r.split('\t')[0]));
     const concepts = concepts_.size;
@@ -132,5 +145,32 @@ if (promptAt > 0) {
     const [hops, cost] = found ? found.split('\t') : ['', ''];
     return [...base, hops, cost ? Number(cost).toFixed(3) : ''].join('\t');
   });
+  let evidence = null;
+  if (flag('--no-secondary') < 0) {
+    const dir = flag('--secondary') > 0 ? value('--secondary') : evidenceDir();
+    if (flag('--secondary') > 0 && (!dir || dir.startsWith('--'))) fail('--secondary needs a directory of materialized graphs');
+    const limit = value('--secondary-limit') === undefined ? 5 : Number(value('--secondary-limit'));
+    if (!Number.isInteger(limit) || limit < 0) fail('--secondary-limit needs a nonnegative integer');
+    if (!dir) console.error('otherwise rank: no research evidence found (install @hereliesaz/otherwise-data or pass --secondary DIR); ranking without it');
+    else {
+      let graph;
+      try { graph = new SecondaryGraph(dir); } catch (e) { fail(e.message); }
+      evidence = out.map((line) => {
+        const [anchor, remote] = line.split('\t');
+        const pair = { anchor, remote, bridge: {} };
+        for (const a of termsFor(anchor, wordOf)) for (const b of termsFor(remote, wordOf)) {
+          for (const [field, hits] of Object.entries(graph.bridge(a, b, limit))) (pair.bridge[field] ??= []).push(...hits);
+        }
+        pair.anchor_evidence = Object.fromEntries(termsFor(anchor, wordOf).map((t) => [t, graph.evidence(t, limit)]));
+        pair.remote_evidence = Object.fromEntries(termsFor(remote, wordOf).map((t) => [t, graph.evidence(t, limit)]));
+        return pair;
+      });
+    }
+  }
+  if (flag('--secondary-json') > 0) {
+    if (!evidence) fail('--secondary-json needs research evidence, which --no-secondary or a missing evidence directory leaves out');
+    writeFileSync(value('--secondary-json'), `${JSON.stringify(evidence, null, 2)}\n`);
+  }
+  if (evidence?.length) out.push('#evidence', ...evidence.map((p) => JSON.stringify(p)));
   console.log(out.join('\n'));
 }
