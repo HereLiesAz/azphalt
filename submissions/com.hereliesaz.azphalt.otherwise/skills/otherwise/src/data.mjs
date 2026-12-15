@@ -1,8 +1,7 @@
 // Locates the otherwise data files. Order: $OTHERWISE_DATA, installed data packages, the repository's data/ folder.
-// Layout under a data root: core/, norms/, idioms/, vectors/, swow/. Packages split it:
-//   @hereliesaz/otherwise-data       core/, norms/, idioms/, vectors/
-//   @hereliesaz/otherwise-data-swow  swow/  (CC BY-NC-ND 3.0; see its LICENSE and NOTICE.md)
-import { existsSync, readFileSync } from 'node:fs';
+// Layout under a data root: core/, norms/, idioms/, vectors/, swow/. One package carries all of it:
+//   @hereliesaz/otherwise-data  (mixed licenses; swow/ is CC BY-NC-ND 3.0, see its NOTICE.md and LICENSE-* files)
+import { existsSync, readFileSync, statSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -11,7 +10,7 @@ const here = dirname(fileURLToPath(import.meta.url));
 function roots() {
   const found = [];
   if (process.env.OTHERWISE_DATA) found.push(process.env.OTHERWISE_DATA);
-  for (const name of ['@hereliesaz/otherwise-data', '@hereliesaz/otherwise-data-swow']) {
+  for (const name of ['@hereliesaz/otherwise-data']) {
     try { found.push(dirname(fileURLToPath(import.meta.resolve(`${name}/package.json`)))); } catch { /* not installed */ }
   }
   found.push(join(here, '..', 'data'), join(here, '..', '..', 'data')); // skill bundle, then repository checkout
@@ -25,8 +24,15 @@ export function dataPath(rel) {
     const path = join(root, rel);
     if (existsSync(path)) return path;
   }
-  throw new Error(`otherwise: data file "${rel}" not found. Install @hereliesaz/otherwise-data${rel.startsWith('swow/') ? '-swow' : ''} or set OTHERWISE_DATA. Looked in: ${tried.join(', ')}`);
+  throw new Error(`otherwise: data file "${rel}" not found. Install @hereliesaz/otherwise-data or set OTHERWISE_DATA. Looked in: ${tried.join(', ')}`);
 }
 
 /** Text of a data file (see dataPath). */
 export const dataText = (rel) => readFileSync(dataPath(rel), 'utf8');
+
+/** Directory of materialized research graphs: `evidence/` under the first data root that has one, else the repository's research/corpora/derived. Null when none. */
+export function evidenceDir() {
+  const candidates = roots().map((root) => join(root, 'evidence'));
+  if (!process.env.OTHERWISE_DATA) candidates.push(join(here, '..', '..', 'research', 'corpora', 'derived'));
+  return candidates.find((c) => existsSync(c) && statSync(c).isDirectory()) ?? null;
+}
