@@ -1,0 +1,24 @@
+{
+  "repository": "HereLiesAz/azphalt",
+  "repository_id": "1296954472",
+  "workflow_path": ".github/workflows/codeql.yml",
+  "execution_repository": "HereLiesAz/workflows",
+  "run_id": "49516967438",
+  "attempt": "1",
+  "created_at": "2026-12-15T10:17:54Z",
+  "conclusion": "success",
+  "target_sha": "d39728b9f18861eb39ebef648f2d80d20d30b804",
+  "target_ref": "main",
+  "event": "workflow_dispatch",
+  "archive": {
+    "status": "complete",
+    "bytes": 279220,
+    "parts": [
+      {
+        "name": "logs.zip",
+        "bytes": 279220,
+        "sha": "f16974fa4c7adef54ede7e0e251ef214e3b5575a"
+      }
+    ]
+  }
+}
