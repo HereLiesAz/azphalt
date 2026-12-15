@@ -1379,14 +1379,14 @@
     },
     {
       "id": "com.hereliesaz.azphalt.otherwise",
-      "version": "0.1.1",
+      "version": "0.6.0",
       "name": "Otherwise",
       "kind": "skill",
       "repo": "(local)",
       "ref": "(local)",
-      "integrity": "sha256-7movThcJkZ+cMO6KOdBtGCz4OrIAEoFNO3BUmHMz8Ks=",
-      "file": "com.hereliesaz.azphalt.otherwise-0.1.1.azp",
-      "bytes": 6217273
+      "integrity": "sha256-jR1OP+98TcCaGde3J7TJWmikXVepH7NNs3+rzqEhozk=",
+      "file": "com.hereliesaz.azphalt.otherwise-0.6.0.azp",
+      "bytes": 6233012
     },
     {
       "id": "com.hereliesaz.azphalt.pack.3d-environment",
