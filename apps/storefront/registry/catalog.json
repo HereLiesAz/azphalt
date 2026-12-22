@@ -30,7 +30,7 @@
       "name": "3D Protrusion",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-3d-protrusion",
-      "ref": "f6998a5e35069625b437b41b237ff98cc8e082df",
+      "ref": "8eac01dec47e92c1a1a7b7ba6d03e1113a70275e",
       "integrity": "sha256-DIR24Z5iOngdaERffo3BiW+WrlQBmN+UQJAKCHLTtwA=",
       "file": "com.hereliesaz.azphalt.3d-protrusion-1.0.0.azp",
       "bytes": 1468
@@ -41,7 +41,7 @@
       "name": "3D Word Flip",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-3d-word-flip",
-      "ref": "0f924cd82995f220ca6e4597a70424d70cd52e7f",
+      "ref": "0485dc7b4e1a2c3b31f4c99f6539ddda0293588a",
       "integrity": "sha256-ju7HAegzcMJqXc1CcYR3MhVVMVu7FCbRqtIw0LwBVOk=",
       "file": "com.hereliesaz.azphalt.3d-word-flip-1.2.0.azp",
       "bytes": 1411
@@ -52,7 +52,7 @@
       "name": "Action Glitch",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-action-glitch",
-      "ref": "1437057c15664f708cd47276fecdfdbd8cf2cc0b",
+      "ref": "3840a75077286ad290ef480c0909b6f7b234ae14",
       "integrity": "sha256-JIXSc89Mex7dls1v+NbBfzkBP7eVUFsp4RNVxOY+dxg=",
       "file": "com.hereliesaz.azphalt.action-glitch-2.0.0.azp",
       "bytes": 1446
@@ -63,7 +63,7 @@
       "name": "Active Camouflage",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-active-camouflage",
-      "ref": "1e63f993211f9c60785f924d53559d209cc69fd2",
+      "ref": "65f9d76908d7718dd9ee76694e35621f09fa025f",
       "integrity": "sha256-t6v6UB1WaczVmn+ikkhdPYLsW0sEyc1XQyfhmkwB7aI=",
       "file": "com.hereliesaz.azphalt.active-camouflage-1.0.0.azp",
       "bytes": 1408
@@ -74,7 +74,7 @@
       "name": "Anamorphic Flare",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-anamorphic-flare",
-      "ref": "45bf87f9aab3274c51b312dd7940e5f5800716b3",
+      "ref": "31541b7613d14bb79efbb4bf70146d2b19d598ca",
       "integrity": "sha256-q+B5dARiFhgb5c6s1HsqXYvQAK7QVIISJnR8wF7nhBA=",
       "file": "com.hereliesaz.azphalt.anamorphic-flare-1.0.0.azp",
       "bytes": 2288
@@ -85,7 +85,7 @@
       "name": "Anger Jiggle",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-anger-jiggle",
-      "ref": "532d5cef153b34bd071c3f38b07ef5461e131056",
+      "ref": "2ab066b3a5248b28e80a5ad67d9999891c37f31b",
       "integrity": "sha256-VaWEtEjgoCb7iBM/En457ftF8SHgVgGGTF4wgHCkjJk=",
       "file": "com.hereliesaz.azphalt.anger-jiggle-2.0.0.azp",
       "bytes": 1392
@@ -96,7 +96,7 @@
       "name": "Atmospheric Fog Submersion",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-atmospheric-fog",
-      "ref": "2af66bb43caa7a2bfd794b4e3f02326f95a001d0",
+      "ref": "cd74917b3b94244b772032628b2a7471ca2a0f7f",
       "integrity": "sha256-EDz138+Bj8u2rWfuvXaoRApvrIRjYOBl8+iz+3xIgbs=",
       "file": "com.hereliesaz.azphalt.atmospheric-fog-1.0.0.azp",
       "bytes": 1382
@@ -107,7 +107,7 @@
       "name": "Audio Skew",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-audio-skew",
-      "ref": "2b8d44fdb31bee9dec964ce92e726d9c6d239bcd",
+      "ref": "ed749cdbbedc4f4f58a7fc596d667eb280f24e28",
       "integrity": "sha256-wNIj9GnOJhuCTfT61CqSGR8BWmcwM8GQnJAkhhEgP+U=",
       "file": "com.hereliesaz.azphalt.audio-skew-2.0.0.azp",
       "bytes": 1393
@@ -118,7 +118,7 @@
       "name": "Smart Auto-Reframe",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-auto-reframe",
-      "ref": "90939d1a429b695fa61eca9a7fc07dd8d133fc5f",
+      "ref": "569ec9377b3a9d2eb0bd3e33d7352c7afd280755",
       "integrity": "sha256-Gf2EXka1gLcnj61G5Jj8eTqkmX5thjsBQ5WHpmRrF+A=",
       "file": "com.hereliesaz.azphalt.auto-reframe-1.0.0.azp",
       "bytes": 1353
@@ -129,7 +129,7 @@
       "name": "Auto-Stagger",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-auto-stagger",
-      "ref": "0c213f7bea8075b93c75fb221c397e0fb8d9e1e5",
+      "ref": "b3403ec15b295db686f39887ee7aa3a5351a7f3c",
       "integrity": "sha256-xtnSe37bwK7fNwqP1GPwFkHWp9uAGcId8kbcnAdwx30=",
       "file": "com.hereliesaz.azphalt.auto-stagger-2.0.0.azp",
       "bytes": 1402
@@ -140,7 +140,7 @@
       "name": "Baby Bloom",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-baby-bloom",
-      "ref": "034ed5e4e87afd093c7f1c44e0643e9a9bcd4dd7",
+      "ref": "aeacbbc1fdd76c8ec397ad64065fb3cd3bca2950",
       "integrity": "sha256-IUD+amNgbum2aLLDEtXp3lg4y0h3byTOb2x49tYqNzw=",
       "file": "com.hereliesaz.azphalt.baby-bloom-1.0.0.azp",
       "bytes": 2255
@@ -151,7 +151,7 @@
       "name": "Beast Shake",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-beast-shake",
-      "ref": "ca026838b5a741a2067116506fa77c0179af5fe3",
+      "ref": "4902fc7caf79d7480f464ea281e315b1ce9a5a9e",
       "integrity": "sha256-YtitW5E8Izt7/YUL6I8K0YJXYPzkRDcA4Cko1DuKrNQ=",
       "file": "com.hereliesaz.azphalt.beast-shake-1.2.0.azp",
       "bytes": 1518
@@ -162,7 +162,7 @@
       "name": "Beat Pulse",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-beat-pulse",
-      "ref": "e2182d954446deb4c6a4acde36913f2a77f1ff60",
+      "ref": "e25b31f445353f0b5b2274c27b4e4aa38218ce32",
       "integrity": "sha256-y8ixWT7u5TWlM1+xv/meDTJM6xUw15iGLWD0yTrmd1M=",
       "file": "com.hereliesaz.azphalt.beat-pulse-1.0.0.azp",
       "bytes": 2362
@@ -173,7 +173,7 @@
       "name": "Bevel & Emboss Lighting",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-bevel-emboss",
-      "ref": "f700886c0a030e56e9a95ee62251052bfe382982",
+      "ref": "fbef3720f7e219c8384dea584985edf3b8a26e6a",
       "integrity": "sha256-OcjWfyDqxMQntTtJ/anOyZHpSdDoSmEDDVDzm38vbU8=",
       "file": "com.hereliesaz.azphalt.bevel-emboss-1.0.0.azp",
       "bytes": 1442
@@ -184,7 +184,7 @@
       "name": "Blur Reveal",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-blur-reveal",
-      "ref": "f3c1d55ff5083471845bc5a184ce8c8421f4d1d6",
+      "ref": "2525b825440d57fbf242642e6cdf6830a44ac438",
       "integrity": "sha256-CRNLh/8R9rRUbkz4NnnRAbMuulWRHbdK4j2ar62QNeg=",
       "file": "com.hereliesaz.azphalt.blur-reveal-1.2.0.azp",
       "bytes": 1370
@@ -195,7 +195,7 @@
       "name": "Bounce",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-bounce",
-      "ref": "7409638c3a5e77b60c0ffd0f0d3280becca153ea",
+      "ref": "dbfe25aef31da7b08f7839304808f8c3ad6d24e4",
       "integrity": "sha256-fQ/XYtvSFDrL8lkrEKd4vXclhoydK2PIJYIRunv15rM=",
       "file": "com.hereliesaz.azphalt.bounce-1.2.0.azp",
       "bytes": 1420
@@ -206,7 +206,7 @@
       "name": "Breathe Scale",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-breathe-scale",
-      "ref": "a9dd6c098acd8f05163bd73fe5bf6762846ee3ad",
+      "ref": "70db556cb2e2eea168332aeb547fbeaf2b8fc4db",
       "integrity": "sha256-WgvQj5zdwrJCxxJy9GkxfTqi1LxHaUS3KmDZpGa6V6I=",
       "file": "com.hereliesaz.azphalt.breathe-scale-2.0.0.azp",
       "bytes": 1390
@@ -261,7 +261,7 @@
       "name": "Camera Controller",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-camera-controller",
-      "ref": "6014db2475330472da44ad8d79cb5434a83230ac",
+      "ref": "8d829d8742812c092512324430ce0f8762fc21c7",
       "integrity": "sha256-qzuVIKRbIW79wCLE6YGyzCDzxrQtds15/cj4gMjrGzw=",
       "file": "com.hereliesaz.azphalt.camera-controller-1.0.0.azp",
       "bytes": 1459
@@ -272,7 +272,7 @@
       "name": "Char Stagger",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-character-stagger",
-      "ref": "88e4efce5e6904fe49aa02b6f971b9b7f6bd3ff7",
+      "ref": "7ab4843a9cf085e3896921971f830eb376e87630",
       "integrity": "sha256-FyA78I4IPULibrzcVSR4cZM6Se+6/DxTJLZDC1y6HRg=",
       "file": "com.hereliesaz.azphalt.character-stagger-1.2.0.azp",
       "bytes": 1383
@@ -283,7 +283,7 @@
       "name": "Checkerboard",
       "kind": "code",
       "repo": "HereLiesAz/azphalt-checkerboard",
-      "ref": "eb68af424dbf0251f6ec6f3f4681d0554dbf5c98",
+      "ref": "c566dcb7b040ece6fbcef9d5b251f379d8b35e40",
       "integrity": "sha256-K2wxBlOnRGB/W+30Voo9K5Xd4m/NxXC3Z6bV8vFV//8=",
       "file": "com.hereliesaz.azphalt.checkerboard-1.0.0.azp",
       "bytes": 14270
@@ -294,7 +294,7 @@
       "name": "Chromatic Pulse",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-chromatic-pulse",
-      "ref": "77555ca854d55ab221ecddfd260dca3a5e84a750",
+      "ref": "74442cfe4164db9460f09c80d8de5cf9c4d31f2e",
       "integrity": "sha256-tU6dqqQ/WmXcTpS24VQ2Iuhw+CSDnBBkOY+hf/yRlVU=",
       "file": "com.hereliesaz.azphalt.chromatic-pulse-1.0.0.azp",
       "bytes": 2195
@@ -305,7 +305,7 @@
       "name": "Cinematic Glow",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-cinematic-glow",
-      "ref": "d0ced8327b9747e019733736ea2c4a01504f5e30",
+      "ref": "d589cb03a16c514f7207f7cdc7ec102f42f4ccae",
       "integrity": "sha256-l75d53HjUTDqodEnG6+5KavVEgbgKH5JOb8aW1C+6aU=",
       "file": "com.hereliesaz.azphalt.cinematic-glow-1.0.0.azp",
       "bytes": 2416
@@ -316,7 +316,7 @@
       "name": "Cinematic Pan",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-cinematic-pan",
-      "ref": "0d7d916b7f08b0ccc46102e7569e6a24d5e0c363",
+      "ref": "6a64ce86dbba5c9d803cb1958feaabd63bdf2632",
       "integrity": "sha256-yP5gjEIYyVxQddl//M+gp06tCTgHS5dX6gIOx9b5/ls=",
       "file": "com.hereliesaz.azphalt.cinematic-pan-1.2.0.azp",
       "bytes": 1431
@@ -327,7 +327,7 @@
       "name": "Cinematic Rise",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-cinematic-rise",
-      "ref": "2d4b8e78078df46b161eab0b308a4a431dd7673e",
+      "ref": "215172be864ca4f5b6155af388cd84f100580651",
       "integrity": "sha256-Z90Ezb8Sq9S7dW6yAvDFvAjzXNnVEb/EJitTKL/qyoI=",
       "file": "com.hereliesaz.azphalt.cinematic-rise-1.2.0.azp",
       "bytes": 1473
@@ -338,7 +338,7 @@
       "name": "Collision Dodge",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-collision-dodge",
-      "ref": "f99523bd74457f3228afa0c751398553ede421c9",
+      "ref": "acdde0a7dc6f49884284d3a2ff74f6ac62645b5f",
       "integrity": "sha256-VrewUTsNd8grgGZ9+/Lmt0ZPKV+C8+8eWCm0uBMieTE=",
       "file": "com.hereliesaz.azphalt.collision-dodge-1.0.0.azp",
       "bytes": 1384
@@ -349,7 +349,7 @@
       "name": "Comic Edge",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-comic-edge",
-      "ref": "b99e9af71dcd1ebfb6537c3b5efa253809670a80",
+      "ref": "1fb0d3c9a1ac6847b30b447ac3c79bb8660f9bd4",
       "integrity": "sha256-0y3RNynVc9OkDbvO53JnCsEAYjExW6DA/BtbPXZKHxg=",
       "file": "com.hereliesaz.azphalt.comic-edge-1.0.0.azp",
       "bytes": 2244
@@ -360,7 +360,7 @@
       "name": "Film Countdown",
       "kind": "code",
       "repo": "HereLiesAz/azphalt-countdown",
-      "ref": "9f4f936cb305a5744c53aa15e8b8871183c8d7f6",
+      "ref": "5b72f8b4f7a996591b2950f6442e728aa8fe5eea",
       "integrity": "sha256-0Ru1/jIlk+EVT4cFPrvXA6VkcVrMEREJSHKPY0pTX50=",
       "file": "com.hereliesaz.azphalt.countdown-1.0.0.azp",
       "bytes": 14282
@@ -371,7 +371,7 @@
       "name": "Cyber Glitch",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-cyber-glitch",
-      "ref": "5f01508060bcffb20901b1a7f1d8f454ed9071e0",
+      "ref": "d483dc40f2165d4892459d4363a650102f391746",
       "integrity": "sha256-z42VS6eRyY2w9lQAcsjI98DeGBOCDsYigtL9cehI3DE=",
       "file": "com.hereliesaz.azphalt.cyber-glitch-1.0.0.azp",
       "bytes": 1460
@@ -404,7 +404,7 @@
       "name": "Depth Hide",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-depth-hide",
-      "ref": "33982436935e2ac25b413af9d111a9b8979e3a2a",
+      "ref": "7b9fc71da01bfccbbab364f35d6a3068c643cdd4",
       "integrity": "sha256-GHIu9IOvtQ2FWrv6drupO2r0zdSJojj6nLrnrCl5lQ4=",
       "file": "com.hereliesaz.azphalt.depth-hide-2.0.0.azp",
       "bytes": 1392
@@ -426,7 +426,7 @@
       "name": "Diarization Box",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-diarization-box",
-      "ref": "9d4c91be64b34a851416265871023f3efcb3216a",
+      "ref": "4f8ceb09fd02f8315461b0aeb225dcf924ef039b",
       "integrity": "sha256-gAyWTdRxsT4iH/UcsRZ5nSVRYArE72k6TXdlcZOHdS4=",
       "file": "com.hereliesaz.azphalt.diarization-box-2.0.0.azp",
       "bytes": 1378
@@ -437,7 +437,7 @@
       "name": "Diarization Flip",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-diarization-flip",
-      "ref": "1ddea674d51cd34b5d931409adf3f85a21b71e93",
+      "ref": "4f31c3ba09398c62a74448750f0a50810514166d",
       "integrity": "sha256-YwJ819Zw1I3ebjsg5G1koiK/Dl9xIq1pApTGA004jtY=",
       "file": "com.hereliesaz.azphalt.diarization-flip-2.0.0.azp",
       "bytes": 1379
@@ -448,7 +448,7 @@
       "name": "Dreamy Glow",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-dreamy-glow",
-      "ref": "856f7e825588d9bb6cd583005ee618303d5f01bd",
+      "ref": "071e83f1a785c614cc540b5e61ee8e0477fda6f4",
       "integrity": "sha256-/Mp+5/28MdN/LUVXFPFoY7/YCd/9o1Vb9BqipbEMPik=",
       "file": "com.hereliesaz.azphalt.dreamy-glow-1.0.0.azp",
       "bytes": 2251
@@ -459,7 +459,7 @@
       "name": "Duotone",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-duotone",
-      "ref": "5dc24eb002833ae44a650b69cb4b7ecf4f82fbaa",
+      "ref": "b0d94442b881417b1a1de1c642397c97c5bea67f",
       "integrity": "sha256-gJY3Beb2EuaHOYqEIwG5TX2F9LnIGePLy05vuj9dmaY=",
       "file": "com.hereliesaz.azphalt.duotone-1.0.0.azp",
       "bytes": 2161
@@ -470,7 +470,7 @@
       "name": "Elastic Drop",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-elastic-drop",
-      "ref": "3b473ff1012e839388f2c28e95a08e79753d1025",
+      "ref": "32a819a4cd41edb817278e384cb7f45b291b888b",
       "integrity": "sha256-QI8Skbu9RYHp3D6BZ3bWkv+BTIoTplK/Fgrzs9tD7Ds=",
       "file": "com.hereliesaz.azphalt.elastic-drop-1.2.0.azp",
       "bytes": 1431
@@ -481,7 +481,7 @@
       "name": "Emphasis Stroke",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-emphasis-stroke",
-      "ref": "5259e765e8604e5e532a6623c7e972fe499a9f70",
+      "ref": "83a7abbae5078ce8bb032aab22fa62c468224fe9",
       "integrity": "sha256-rIdsyKx4SSdmvhCbCKykGV1dW+65tIS2HGLso3JWB8g=",
       "file": "com.hereliesaz.azphalt.emphasis-stroke-2.0.0.azp",
       "bytes": 1432
@@ -492,7 +492,7 @@
       "name": "Environment Color Bleed",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-environment-bleed",
-      "ref": "c2e7f8cbe0bb282a34ce1a59f91c4c6bd8e5b981",
+      "ref": "f78affb1e1a8fe8cd73adce96fdef154d74395ac",
       "integrity": "sha256-DNCJ6ltkvCB+fSQQxgBXST5+C/+mJkqP/UZfo402ZxM=",
       "file": "com.hereliesaz.azphalt.environment-bleed-1.0.0.azp",
       "bytes": 1393
@@ -503,7 +503,7 @@
       "name": "Face Anchor",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-face-anchor",
-      "ref": "b2c10f94b2b568007abf065d46a8a37fd92a74af",
+      "ref": "d980c8cdd52f91611e4db9d97d7b2d8e8457b4da",
       "integrity": "sha256-5MbkHzI+n8KmTZle1gpY1bQ5b4lrpWMX080C56bg0xs=",
       "file": "com.hereliesaz.azphalt.face-anchor-2.0.0.azp",
       "bytes": 1328
@@ -514,7 +514,7 @@
       "name": "Face Scale",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-face-scale",
-      "ref": "b8d596ea2f843e680742a23f2362d15f8b0ff712",
+      "ref": "6fa66f39bc22c9924e0910b1a1c2081519ad9f21",
       "integrity": "sha256-tqKxtl+jytVnt79f6UCfXP5hn5K2cLMkGEM435hKpD8=",
       "file": "com.hereliesaz.azphalt.face-scale-2.0.0.azp",
       "bytes": 1378
@@ -525,7 +525,7 @@
       "name": "Fade Up",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-fade-up",
-      "ref": "0d1870b4aac0433e20e31d7aaf60b3b88b46be0d",
+      "ref": "b8e6ba48be41cf778ec9d9d88796e05de60c864d",
       "integrity": "sha256-E6x9ibVlK7hIyWItFD/iyaemky0lDxceMuptwv29iKQ=",
       "file": "com.hereliesaz.azphalt.fade-up-1.2.0.azp",
       "bytes": 1389
@@ -536,7 +536,7 @@
       "name": "Fast Neural Style",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-fast-neural-style",
-      "ref": "65cf203c2ed11eccad484b2d749140a4ec77e16e",
+      "ref": "a040d6eda3158f5bea2513b7fa8b26b44d3d77f5",
       "integrity": "sha256-3XQ9R8qMnVHHIlq8LNJ3BJko9n+mrDdppPrQA337/LA=",
       "file": "com.hereliesaz.azphalt.fast-neural-style-1.0.0.azp",
       "bytes": 1506
@@ -547,7 +547,7 @@
       "name": "Film Burn",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-film-burn",
-      "ref": "c2ba596ceb8fc6b7358c25d3999f35c607dd06ef",
+      "ref": "b02ac61b25396cad78e041c517c1859f255bc34c",
       "integrity": "sha256-yQp1jqlJ5EqKgeip1qxcBuxU/UvzKmTKG0WetmzTlLU=",
       "file": "com.hereliesaz.azphalt.film-burn-1.0.0.azp",
       "bytes": 2250
@@ -558,7 +558,7 @@
       "name": "Vintage Film Damage",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-film-damage",
-      "ref": "3172d4323c6a1b824ee3f57c27ad94f75d0c24bd",
+      "ref": "f892c51c7ba92fd43ba71155ca3fc699444127c5",
       "integrity": "sha256-ffqGzcIWTqSXzpmjMdSqJ/ZBmrGv1oDSFy3ykUXFMHw=",
       "file": "com.hereliesaz.azphalt.film-damage-1.0.0.azp",
       "bytes": 1481
@@ -569,7 +569,7 @@
       "name": "Floor Reflection",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-floor-reflection",
-      "ref": "34be999e411faee3056f7514349f573fbb69da4f",
+      "ref": "9615ff682760613f84ac5f29054b0228515e5aa5",
       "integrity": "sha256-Q7VozO+cSi02SkKklBmiX0txRGSu50sfBqJRynmV4SU=",
       "file": "com.hereliesaz.azphalt.floor-reflection-1.0.0.azp",
       "bytes": 1347
@@ -580,7 +580,7 @@
       "name": "Focus Match",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-focus-match",
-      "ref": "377f0706f02eaa78cecd038bdd910ea52e94f3c8",
+      "ref": "8469aefc2f670f55fac2388799eb6e3ce8199945",
       "integrity": "sha256-nroxmGAHWgFDwfTMQ/pwdJVAyXl9KIQc2pzAM5ObCAA=",
       "file": "com.hereliesaz.azphalt.focus-match-2.0.0.azp",
       "bytes": 1382
@@ -591,7 +591,7 @@
       "name": "Frost Glass",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-frost-glass",
-      "ref": "2c0f21e7b273663d4ab8351cd90f48a9d1bb9abd",
+      "ref": "cb1bcaf324628ab97c1568394e819d58c0811e15",
       "integrity": "sha256-sHQZbeQ68Y5+nxgOVi7YLZa+uHXJpjzVO5S1A84BILo=",
       "file": "com.hereliesaz.azphalt.frost-glass-1.0.0.azp",
       "bytes": 2316
@@ -602,7 +602,7 @@
       "name": "Eye-Contact Dodge",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-gaze-dodge",
-      "ref": "7f59daf89933c14393fce9651dca9be16ce4986e",
+      "ref": "4e9e052fcac332adde2f8803ea603f804ef0096a",
       "integrity": "sha256-1hKwvKyp+oy4/0WbzJxACDSzv0jryFAMtPZXQ2W4kuQ=",
       "file": "com.hereliesaz.azphalt.gaze-dodge-2.0.0.azp",
       "bytes": 1384
@@ -613,7 +613,7 @@
       "name": "Glass Refraction",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-glass-refraction",
-      "ref": "976f283ae2db44bc8f9332bb23b969755c049892",
+      "ref": "b1f3615bf9b2d7aafc5be1e6353411cf6e0d150c",
       "integrity": "sha256-eRKFgVhahc5W6cZkRkU0huq1ZEuls0QEhpWRqHALOwg=",
       "file": "com.hereliesaz.azphalt.glass-refraction-1.0.0.azp",
       "bytes": 1345
@@ -624,7 +624,7 @@
       "name": "Glitch Decode",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-glitch-decode",
-      "ref": "b5a67e9f23e13b9a4720b74493669599db4fe619",
+      "ref": "b5a7b14c0905ed0200a082718663b924fb41e08c",
       "integrity": "sha256-b96i7JINrZMC3cBXM/hgZ3bzLvMu008jq5Cz1pOQOSM=",
       "file": "com.hereliesaz.azphalt.glitch-decode-1.2.0.azp",
       "bytes": 1464
@@ -635,7 +635,7 @@
       "name": "Glitch Slice",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-glitch-slice",
-      "ref": "bfe96aeaa410c1b33b35844f9342ce67f5c38fa1",
+      "ref": "8556f022639bbe383723c685d5acb54c193c7cb8",
       "integrity": "sha256-PlmFzmHYeMmkuSYevOWLMwgr7r5D4TYDNBBrFByENUc=",
       "file": "com.hereliesaz.azphalt.glitch-slice-1.0.0.azp",
       "bytes": 2353
@@ -646,7 +646,7 @@
       "name": "Gradient",
       "kind": "code",
       "repo": "HereLiesAz/azphalt-gradients",
-      "ref": "0615e27997f6274f2f6c703031bc2c6d1a511a5b",
+      "ref": "6fa26102c26b92d2ad50bba7eb7d6b04f2d54728",
       "integrity": "sha256-SP4JnpvI8wHMHHkSwuhoaxCYQtiITU3Goa7Dsjxsvaw=",
       "file": "com.hereliesaz.azphalt.gradients-1.0.0.azp",
       "bytes": 14224
@@ -679,7 +679,7 @@
       "name": "Grid Guide",
       "kind": "code",
       "repo": "HereLiesAz/azphalt-grid-guide",
-      "ref": "b828940d5d0bf2589efab51cf1ada44e89de8bab",
+      "ref": "af607f910f043c88dfb53e018d31ed8cf0b87d6c",
       "integrity": "sha256-+tfG+3OZ4eFlnMwGAoyCOGYwaiGRIOZQlbhAZQCYeJw=",
       "file": "com.hereliesaz.azphalt.grid-guide-1.0.0.azp",
       "bytes": 15203
@@ -690,7 +690,7 @@
       "name": "GTCRN",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-gtcrn",
-      "ref": "3e365ea7da8c44fefa1e2d742c596b6791345fa8",
+      "ref": "b0dbbea7a1bee4348687111b37beae6f40bbc238",
       "integrity": "sha256-DFmw6DsQ8PQ02r2qnoBflAgp7ke2gh5aMkBgBjzI3eo=",
       "file": "com.hereliesaz.azphalt.gtcrn-1.0.0.azp",
       "bytes": 1431
@@ -712,7 +712,7 @@
       "name": "Halftone",
       "kind": "code",
       "repo": "HereLiesAz/azphalt-halftone",
-      "ref": "794ad2a142b437aabe1b9a22b7bc14681113e540",
+      "ref": "eaf91cbf8464decfaa9778abb59f7b9a81e02d6e",
       "integrity": "sha256-ihY4ZEeUd8Zb0ihUXp/zoqPeuULyPx/agIc5SMpn3/Y=",
       "file": "com.hereliesaz.azphalt.halftone-1.0.0.azp",
       "bytes": 15475
@@ -723,7 +723,7 @@
       "name": "Hop In (Squash & Stretch)",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-hop-in",
-      "ref": "452e2dbeb5bea5c1444931fe3548e073358dcf7a",
+      "ref": "f93da76d0594c7a2152a901f2fe64e61711552c8",
       "integrity": "sha256-/tHvmt6771FCTHLqf/UTo+1GOvSyKSG72q9atnvKEFY=",
       "file": "com.hereliesaz.azphalt.hop-in-1.2.0.azp",
       "bytes": 1532
@@ -734,7 +734,7 @@
       "name": "Hormozi Pop",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-hormozi-pop",
-      "ref": "b33ce059383e70f68f2b31d08d45b6116e2d9e59",
+      "ref": "5303a9bc34238cbaf2f5670463cf7ecfbbf18122",
       "integrity": "sha256-2UoapPaQ2qXii+ySzhylJFJUdZaH0Vt4K6AHR8cbqrU=",
       "file": "com.hereliesaz.azphalt.hormozi-pop-1.2.0.azp",
       "bytes": 1515
@@ -745,7 +745,7 @@
       "name": "Subject Isolate & Glow",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-isolate-glow",
-      "ref": "07eee84ed8d89b80dca8ec93e516965a5cc7a9be",
+      "ref": "8c6551ab5c2c358e602024a469354b92fcf49546",
       "integrity": "sha256-4ryILEvQUj/ETDJV4Ehiz5bhbfeOcULAm8JbMwfr/6o=",
       "file": "com.hereliesaz.azphalt.isolate-glow-1.0.0.azp",
       "bytes": 1401
@@ -756,7 +756,7 @@
       "name": "Joy Pop",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-joy-pop",
-      "ref": "26d53d07d1746f4ab9c7b3560aca8bac1903ccfb",
+      "ref": "9924736d387a6088e5d8e836bf0912527d557ee6",
       "integrity": "sha256-Ft6DkLLkXtrAqUwK2l/FAD2VTOZOckw1ISS+SgSw+/0=",
       "file": "com.hereliesaz.azphalt.joy-pop-2.0.0.azp",
       "bytes": 1394
@@ -767,7 +767,7 @@
       "name": "Kaleidoscope Spin",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-kaleidoscope-spin",
-      "ref": "d31e453ef02eb9a77272fbe2af485a00c0222266",
+      "ref": "bbce7a3e7695b17fe2efadc06b9232a9ffeed289",
       "integrity": "sha256-wlXR8RbHmC0w8i/pGDB9Rh9FTJLRotD5BMO9PsQr6ZA=",
       "file": "com.hereliesaz.azphalt.kaleidoscope-spin-1.0.0.azp",
       "bytes": 2106
@@ -778,7 +778,7 @@
       "name": "Karaoke Sweep",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-karaoke-sweep",
-      "ref": "62e5c78dee9b062fc1c46cde25f2dab7a9240410",
+      "ref": "375352e650be7e1b925211e2920a2fdf2ac646b6",
       "integrity": "sha256-rGa8OVFkUNg+hOm5N2xyzddfwq0V1I2WzTzTGMrfExA=",
       "file": "com.hereliesaz.azphalt.karaoke-sweep-1.2.0.azp",
       "bytes": 1462
@@ -921,7 +921,7 @@
       "name": "LaMa",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-lama",
-      "ref": "8937010b9ba9fac987ffb69d476c019411678ba5",
+      "ref": "c7d2ad44b960f0aec349d019ee6eb101c410f75a",
       "integrity": "sha256-7g7Vqb/EtsafFc1mCjXAo5DoS/azTv4s6nsDhxMsV9U=",
       "file": "com.hereliesaz.azphalt.lama-1.0.0.azp",
       "bytes": 1414
@@ -932,7 +932,7 @@
       "name": "Lens Flare",
       "kind": "code",
       "repo": "HereLiesAz/azphalt-lensflare",
-      "ref": "32d14bc646cf2ae68fe02701adba25323b63d8b9",
+      "ref": "a371f0478be5dac871b8f4b89f67d77c7641977e",
       "integrity": "sha256-Krbw3fFyx9gdv3TSrGwNe9GCcA2+ebQrujRpqqEm+uQ=",
       "file": "com.hereliesaz.azphalt.lensflare-1.0.0.azp",
       "bytes": 14299
@@ -943,7 +943,7 @@
       "name": "Light Leak Sweep",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-light-leak-sweep",
-      "ref": "284da15b8847f51604a7d80332e9a1e699159f8a",
+      "ref": "16bceaf40cad018b1eb574f3f9cc6a53939d3403",
       "integrity": "sha256-SLaZJYjevxMu7oFdhYn8bZKxWUT32bpxIxIXCBfmekU=",
       "file": "com.hereliesaz.azphalt.light-leak-sweep-1.0.0.azp",
       "bytes": 2167
@@ -954,7 +954,7 @@
       "name": "Liquid Chrome",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-liquid-chrome",
-      "ref": "6461cc502315ebac8722fc39c018982ab3483b0a",
+      "ref": "f467962b25ff3654998c0e6c3b75f942ee639d93",
       "integrity": "sha256-e7OzesYLsprlWozCWr02Z+OxZPfy4j/lZXJP5O7FfVU=",
       "file": "com.hereliesaz.azphalt.liquid-chrome-1.0.0.azp",
       "bytes": 2215
@@ -1207,7 +1207,7 @@
       "name": "Loudness Color",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-loudness-color",
-      "ref": "e39eaad329c621b0b919488d6371d270da4bdca4",
+      "ref": "f260ad5bc8d4705b0caeb280ca95298570696034",
       "integrity": "sha256-CEu95Xs/CQJt31iqp7EwAHyXpx5z4GhScpDc7cnzkzc=",
       "file": "com.hereliesaz.azphalt.loudness-color-2.0.0.azp",
       "bytes": 1378
@@ -1229,7 +1229,7 @@
       "name": "MiDaS",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-midas",
-      "ref": "285c4cdd19587536d788272a94731da7d3406450",
+      "ref": "e64529febd091b73632381777406849fb44fbd45",
       "integrity": "sha256-15pJJwRNATWMAwOmdV/hd5mBYvDMvsLeYO3daS0xW3k=",
       "file": "com.hereliesaz.azphalt.midas-1.0.1.azp",
       "bytes": 1999
@@ -1240,7 +1240,7 @@
       "name": "MIRNet",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-mirnet",
-      "ref": "4517a3373faf26de8af55c6d40843ac3000f6069",
+      "ref": "c4828c3ea32e0e8a2dde38b073a280787804421c",
       "integrity": "sha256-sePePy840JEtnbxoFnXMjh14UhsPxCqSXs1/j43qyLQ=",
       "file": "com.hereliesaz.azphalt.mirnet-1.0.0.azp",
       "bytes": 1432
@@ -1251,7 +1251,7 @@
       "name": "MobileFaceNet",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-mobilefacenet",
-      "ref": "06a97ea080bca6da78aaab29f902b1b3c58f2361",
+      "ref": "82c755dcf36e4e6158f294d9ea28a782cecf7731",
       "integrity": "sha256-RDcXH5UF4YQF8FFv46H58LSqdPca3V/K1pdgFaisRBw=",
       "file": "com.hereliesaz.azphalt.mobilefacenet-1.0.0.azp",
       "bytes": 1443
@@ -1262,7 +1262,7 @@
       "name": "MobileNetV3",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-mobilenet",
-      "ref": "a05fa3fbeab12865cfca614f53fb8194224543b9",
+      "ref": "434c8b7748a2e3ada8b079e6712473219d8fa66d",
       "integrity": "sha256-Zq/RqKV5p31y729GD+GKQZvamq6Od9WYOMMrszkm9is=",
       "file": "com.hereliesaz.azphalt.mobilenet-1.0.0.azp",
       "bytes": 1548
@@ -1284,7 +1284,7 @@
       "name": "Moondream 2",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-moondream",
-      "ref": "ac189f78845c0a7c5ff1ce0ad2f592341c8a6c4e",
+      "ref": "6445d36486df61d1320312add488b77247aa97f2",
       "integrity": "sha256-stzzIiwrapd/IyoEU20zIcu7PDH25qPnucn1S6s6Vro=",
       "file": "com.hereliesaz.azphalt.moondream-1.0.0.azp",
       "bytes": 1457
@@ -1295,7 +1295,7 @@
       "name": "Cinematic Motion Blur",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-motion-blur",
-      "ref": "6e4ce86406f553c678367d75f077c93796d9a842",
+      "ref": "4da700ebb646423992e655a5f66285c4e3763885",
       "integrity": "sha256-Yeqo7/6J0oDaVI9v+4hqe5Xve4dCDnX22cjprIju8mM=",
       "file": "com.hereliesaz.azphalt.motion-blur-1.0.0.azp",
       "bytes": 1363
@@ -1306,7 +1306,7 @@
       "name": "Motion Tracker",
       "kind": "code",
       "repo": "HereLiesAz/azphalt-motion-tracking",
-      "ref": "edfa67517ae2ff798e823ec6478e8c1e8db5dba0",
+      "ref": "02bf73914294484e10ba66243fb605a755e6baa9",
       "integrity": "sha256-0OzBqVMCO0ZaxK4UsjLVwyO6V+oRcH0gAD8/w8tUmJE=",
       "file": "com.hereliesaz.azphalt.motion-tracking-1.0.0.azp",
       "bytes": 14328
@@ -1317,7 +1317,7 @@
       "name": "Motion Wind Warp",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-motion-wind-warp",
-      "ref": "123192ab9655084c3a55b542e9c52ca6b3cef711",
+      "ref": "e0a214b58f8727b634529666127e6239aec5699a",
       "integrity": "sha256-dh2cA9Uo5vQyxuUxCd3/BLqd5Z+cmjxLe4cCl94B/Rw=",
       "file": "com.hereliesaz.azphalt.motion-wind-warp-1.0.0.azp",
       "bytes": 1389
@@ -1328,7 +1328,7 @@
       "name": "Neon Pulse",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-neon-pulse",
-      "ref": "5d5c016070abda0e5f8f37cd74f3925e8cccba41",
+      "ref": "a910eac1ffd1b959da035deb06a7df9f97fa81bd",
       "integrity": "sha256-S422h8mqUBQpGl4xvIBYgaZkGvAd7OXjU4S6OuBouhg=",
       "file": "com.hereliesaz.azphalt.neon-pulse-1.2.0.azp",
       "bytes": 1485
@@ -1339,7 +1339,7 @@
       "name": "Neon Rim Pulse",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-neon-rim-pulse",
-      "ref": "4e3bf488da2b01c003d1a7a47f6d6a11daa42ca0",
+      "ref": "677a81da1c961b2f573430fe49d87c852f8cea75",
       "integrity": "sha256-4u+W+cg1yfPoeKEPp8Ac8d8KhSYplOGUO/TvDFZ3BDc=",
       "file": "com.hereliesaz.azphalt.neon-rim-pulse-1.0.0.azp",
       "bytes": 2265
@@ -1350,7 +1350,7 @@
       "name": "Digital Noise",
       "kind": "code",
       "repo": "HereLiesAz/azphalt-noise",
-      "ref": "83668951bc5e71a199b96e58fd583e0b234cf77b",
+      "ref": "730d2cf071045abfab871859ba8fe48eb1618af0",
       "integrity": "sha256-1lmLNWVXEn38DybE/8w86S4KbyN4mFj9/TrFWhNcn58=",
       "file": "com.hereliesaz.azphalt.noise-1.0.0.azp",
       "bytes": 14256
@@ -1361,7 +1361,7 @@
       "name": "Motion Tracking - Object Follow",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-object-tracking",
-      "ref": "bd24f5e1de346f9e9e5f64db91bd386773237add",
+      "ref": "4bb9151683307c9c2a8bb65adb03f1b997578faf",
       "integrity": "sha256-Q80keWJBLIjW/tJYRmNfHKxsZLF4KZTQermiuZ86SAA=",
       "file": "com.hereliesaz.azphalt.object-tracking-1.0.0.azp",
       "bytes": 1367
@@ -1372,7 +1372,7 @@
       "name": "Optical Flow Time Ramp",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-.optical-timeramp",
-      "ref": "1c067e2779f2386ad12a09067dfe58b1dd1ed344",
+      "ref": "2814f89a91455b02e1454144c87ef767d9c5fcd8",
       "integrity": "sha256-JDYASlYPK0BBkoTaKEF6KanQLoZ0m0j/XlWswkll7E4=",
       "file": "com.hereliesaz.azphalt.optical-timeramp-1.0.0.azp",
       "bytes": 1392
@@ -1702,7 +1702,7 @@
       "name": "Page Curl Bend",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-page-curl",
-      "ref": "802bd834942ff1e88ef758ebcff214c14fedc383",
+      "ref": "3e314de3ed71ffd8a5ad8df013af64dc7205d136",
       "integrity": "sha256-KPNCIspytXxoPhlZbSZ6kwBbNBv5XbkBaqfwUj5F49M=",
       "file": "com.hereliesaz.azphalt.page-curl-1.0.0.azp",
       "bytes": 1392
@@ -1713,7 +1713,7 @@
       "name": "Parallax Depth Generator",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-parallax-depth",
-      "ref": "4b9dc6860db96edc1f0faeb783c541627ba65ccd",
+      "ref": "b4c17dd0072cb40f673b9e490ce30f9fa8b71b5d",
       "integrity": "sha256-LbFl3AUQ0t6LU94hm4hUsV0FFup6bC/1/eBesx9ChZw=",
       "file": "com.hereliesaz.azphalt.parallax-depth-1.0.0.azp",
       "bytes": 1390
@@ -1724,7 +1724,7 @@
       "name": "Particle Shatter",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-particle-shatter",
-      "ref": "4bbf2eb7ee7fbf860197df8db12afbaab7a46769",
+      "ref": "98016dc8f539b373919ed343b72152457d1d508e",
       "integrity": "sha256-X39iUuAspKNabLi62+GlqOU0n18shBcRm4bmNaH6q48=",
       "file": "com.hereliesaz.azphalt.particle-shatter-1.0.0.azp",
       "bytes": 1340
@@ -1735,7 +1735,7 @@
       "name": "Particles",
       "kind": "code",
       "repo": "HereLiesAz/azphalt-particles",
-      "ref": "eb3b49fb5f9e7bcaccae6616795b978b1d5d18a4",
+      "ref": "323ba217466692aca2b9a52099fb426f46aa674f",
       "integrity": "sha256-rA5I7/L5pIFC/WwOhaxNSDqsWh4n4hl3haIIA5bsQiA=",
       "file": "com.hereliesaz.azphalt.particles-1.0.0.azp",
       "bytes": 14266
@@ -1746,7 +1746,7 @@
       "name": "Pro Picture-in-Picture",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-pip",
-      "ref": "1afb6d4ed63b5faede06a77f43c89bac9e903cd1",
+      "ref": "c695c67f723d18de2eeab92fdb08945d62272eb9",
       "integrity": "sha256-x5cBg3yuq7Nqx795iAL2ZWgiGzXdNo0FaXio81OUS58=",
       "file": "com.hereliesaz.azphalt.pip-1.0.0.azp",
       "bytes": 1476
@@ -1757,7 +1757,7 @@
       "name": "Piper (English)",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-piper-en",
-      "ref": "abefbd8b0bd9772da0c2b7b0149100923f736123",
+      "ref": "f3296b29fa4f91c1ae12540f725d324c8d8b3d0b",
       "integrity": "sha256-PvLhfHnMzU0nRsTCuTEZvlpuX6YNiU/rviSQQgFYBYs=",
       "file": "com.hereliesaz.azphalt.piper-en-1.0.0.azp",
       "bytes": 1425
@@ -1768,7 +1768,7 @@
       "name": "Pitch Rotation",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-pitch-rotation",
-      "ref": "ffeb732b93bfafdcf2b0187c08ce70591335efbb",
+      "ref": "e4294e8d294b9e8196f249d77e3d6c8b3d1c2e61",
       "integrity": "sha256-iZ5Q+ZpjY85tsgidUybU/GCbKQzmr3DRjQRRNm3md3s=",
       "file": "com.hereliesaz.azphalt.pitch-rotation-2.0.0.azp",
       "bytes": 1376
@@ -1779,7 +1779,7 @@
       "name": "Pitch Y-Tracker",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-pitch-tracker",
-      "ref": "1a5f1f3e2ffd90cd132c74469c6e8a51a368d372",
+      "ref": "50a10fdf726730e0c592bbe3638c56777b30cde1",
       "integrity": "sha256-0+zqbwvtYArtjG0gtiDBK976VjNnpfaOPSBwCXuCL4g=",
       "file": "com.hereliesaz.azphalt.pitch-tracker-2.0.0.azp",
       "bytes": 1392
@@ -1790,7 +1790,7 @@
       "name": "Motion Tracking - Planar Pin",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-planar-tracking",
-      "ref": "5fa8fc9079aeed6a5b368379be129207e13bb543",
+      "ref": "dade20ef0a41cefbf40fd196a93bd34d74724fb8",
       "integrity": "sha256-HAndTAbGBxvvmtmnj/R6FnfLzNX/+jsvBS2RJedSyh8=",
       "file": "com.hereliesaz.azphalt.planar-tracking-1.0.0.azp",
       "bytes": 1368
@@ -1801,7 +1801,7 @@
       "name": "Pop In",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-pop-in",
-      "ref": "25ef73e2eb43edf6adf0d71a003fa367cc094c36",
+      "ref": "7773277e0fe83b5ddf39eec1d5778b0031d44be1",
       "integrity": "sha256-R7MhvU/FiyhGGWRhcOAt/H7iBIxp5jt4XA8eLI4ZeyU=",
       "file": "com.hereliesaz.azphalt.pop-in-1.2.0.azp",
       "bytes": 1394
@@ -1812,7 +1812,7 @@
       "name": "Prism Flare",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-prism-flare",
-      "ref": "73cbbe16d5467d01ab718779d226317de638e1b0",
+      "ref": "8a1625dc2115784e683adaf29e44f6e876b3d9bd",
       "integrity": "sha256-cXLOI0oYgud0UXvHP5yScYeaxZKkZHBWPbRBLeHAs4g=",
       "file": "com.hereliesaz.azphalt.prism-flare-1.0.0.azp",
       "bytes": 2386
@@ -1823,7 +1823,7 @@
       "name": "pyannote Segmentation",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-pyannote-segmentation",
-      "ref": "27c124176d283d399b97d50c6ad82ff19efe5208",
+      "ref": "7d25a47ff0c6a880037ddc0bcb080317548e9a47",
       "integrity": "sha256-W3k7oXt96lqaQKVVC4v8zpx/77srIFh8VJmtB9WtmPE=",
       "file": "com.hereliesaz.azphalt.pyannote-segmentation-1.0.0.azp",
       "bytes": 1396
@@ -1834,7 +1834,7 @@
       "name": "Real-ESRGAN",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-real-esrgan",
-      "ref": "7c33de9f7d6a6698f8d182b03d308b8c5d5618c6",
+      "ref": "57b5cdc2e056cf1d3112d3fbe5ad427374d36dcc",
       "integrity": "sha256-++xdtRoftL0Bmsh5aPTaj8+AwtKBIN7f2nyXHjnH/e0=",
       "file": "com.hereliesaz.azphalt.real-esrgan-1.0.0.azp",
       "bytes": 1506
@@ -1845,7 +1845,7 @@
       "name": "Rotate Snap",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-rotate-snap",
-      "ref": "3e0e1797b6c049af99c5c0a027ca65636b9dc3a4",
+      "ref": "e4406c109316dddd630690a52b7a1409c2c24d84",
       "integrity": "sha256-hbRvdxpE0seSZ1R5Ik1Oy4git/EmUCFJDzceoGdHgOA=",
       "file": "com.hereliesaz.azphalt.rotate-snap-1.2.0.azp",
       "bytes": 1468
@@ -1856,7 +1856,7 @@
       "name": "RSVP Delivery",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-rsvp-delivery",
-      "ref": "17e0b6ae7638409c00ec2b8548bcc56be4a4a429",
+      "ref": "e8386d32bd572f69261206263b76618777a2bbdf",
       "integrity": "sha256-1OO8/CFg5MfHRvpUmYoG2DCeIf6sBhzRwemepTeEE+Y=",
       "file": "com.hereliesaz.azphalt.rsvp-delivery-1.2.0.azp",
       "bytes": 1424
@@ -1867,7 +1867,7 @@
       "name": "Scale Stagger",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-scale-stagger",
-      "ref": "6e3cb57a4f7fc233a513f2f6f2734e781969343a",
+      "ref": "6e9b7099826d15dd4fdf43a3655e60122a9f458b",
       "integrity": "sha256-cVpg7dHqdbF9Qf8g7MJ+94tsr4MtVUozdcRbuHVt7UQ=",
       "file": "com.hereliesaz.azphalt.scale-stagger-1.2.0.azp",
       "bytes": 1371
@@ -1878,7 +1878,7 @@
       "name": "Scene-Lit Shadow",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-scene-lit-shadow",
-      "ref": "5aa37fb74d5e566888388198640a1af7e96ea114",
+      "ref": "7a4ad18443a4a0142fccc162b5e76ce385e35427",
       "integrity": "sha256-VTc5ZDLDrnHHBPq0Kam6OTCUTRYMSWlQ4G8uBnpmXZM=",
       "file": "com.hereliesaz.azphalt.scene-lit-shadow-1.0.0.azp",
       "bytes": 1439
@@ -1889,7 +1889,7 @@
       "name": "Selfie Segmentation",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-selfie-segmentation",
-      "ref": "e19b4634fffb97eb28b82b8e485bca579cfa1a44",
+      "ref": "32ee720cf0351977f210c02e3b01e35d0072fba1",
       "integrity": "sha256-lynlvB6loBq5no5p4muB+1YaYccxpLIFmqJWA8132Ek=",
       "file": "com.hereliesaz.azphalt.selfie-segmentation-1.0.0.azp",
       "bytes": 1458
@@ -1900,7 +1900,7 @@
       "name": "Sentiment Hue",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-sentiment-hue",
-      "ref": "a61bff73599f50e13e72a4da9c99bc4b9c39d01a",
+      "ref": "ba7b5eefbdfabba83520c88ae704430d2d9f65ec",
       "integrity": "sha256-Gd4KW+tq4Ez9wCNwnPLphvEFGs19sUc/h0q3P2M7v1o=",
       "file": "com.hereliesaz.azphalt.sentiment-hue-2.0.0.azp",
       "bytes": 1376
@@ -1911,7 +1911,7 @@
       "name": "Slide Right",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-slide-right",
-      "ref": "44df725d5cc7a024684770479cabd7a5c830867f",
+      "ref": "83c848f1fe7d27a4235864120582c53fb4d7d642",
       "integrity": "sha256-uTMxrpdbsr37wjxspXuWMw/qke7BiqucTOCIhl5jrd4=",
       "file": "com.hereliesaz.azphalt.slide-right-1.2.0.azp",
       "bytes": 1393
@@ -1922,7 +1922,7 @@
       "name": "Slump (Disappointment)",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-slump-disappointment",
-      "ref": "c613964e1646fd889da62e809ce55da1143fc7d9",
+      "ref": "2748e8630748446e465210516576c53fd2844922",
       "integrity": "sha256-qtEKgnQhsbSmutjs5JpG8u0PS/7o0pQAB7x3pW21kHI=",
       "file": "com.hereliesaz.azphalt.slump-disappointment-1.2.0.azp",
       "bytes": 1458
@@ -1933,7 +1933,7 @@
       "name": "SMPTE Color Bars",
       "kind": "code",
       "repo": "HereLiesAz/azphalt-smpte",
-      "ref": "0337803d57969dfd85990dea0ebf5a667ae851e1",
+      "ref": "03a08507fc48b412731f6c04663525af8e55a205",
       "integrity": "sha256-0nVLEjvBRy6nKYp+c/icL96QJpv7L0WbSpaoZjj+VL8=",
       "file": "com.hereliesaz.azphalt.smpte-1.0.0.azp",
       "bytes": 14255
@@ -1944,7 +1944,7 @@
       "name": "Solid Color",
       "kind": "code",
       "repo": "HereLiesAz/azphalt-solid",
-      "ref": "71711cbe5c6077229b950cb1b62b6c3ecbd6fbff",
+      "ref": "d84be7bdc720071880250b07ddc9e8e670e3685e",
       "integrity": "sha256-xABDV7Ll1Az2lKEqXERJi9aZ2QWteyZL7Wr4RaB940c=",
       "file": "com.hereliesaz.azphalt.solid-1.0.0.azp",
       "bytes": 14191
@@ -1955,7 +1955,7 @@
       "name": "Speaker Drop",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-speaker-drop",
-      "ref": "9c981a41e93b7d385b278df2e0b917e8edf53a69",
+      "ref": "97e0a5e37705e0a88122ddfcb7a888cad8b09c60",
       "integrity": "sha256-yGEbI6EX5bpOyYuHNZsEmFc3yMdWP94IQ3LRlyUYDwo=",
       "file": "com.hereliesaz.azphalt.speaker-drop-2.0.0.azp",
       "bytes": 1378
@@ -1966,7 +1966,7 @@
       "name": "Speaker Pan",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-speaker-pan",
-      "ref": "fc72f1eb625e5eaea124af21a9a114690d345d29",
+      "ref": "4bdda30c327d5b6d5d395c194598584f8ca08f40",
       "integrity": "sha256-2ieNngBzw5u3NhhD6flzEDsk6QnscFqcP5HpZc7tD7Y=",
       "file": "com.hereliesaz.azphalt.speaker-pan-2.0.0.azp",
       "bytes": 1384
@@ -1977,7 +1977,7 @@
       "name": "Speed Blur",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-speed-blur",
-      "ref": "57a75e5d3bcb62379f8d179aded5107c84a378d9",
+      "ref": "ee54914a4e1b1a2f5473ae7d0f89fd479490efe4",
       "integrity": "sha256-GHep06W4WxTCB4BB/+eKGZveUgsDm40lRXUmkpzHeVA=",
       "file": "com.hereliesaz.azphalt.speed-blur-2.0.0.azp",
       "bytes": 1376
@@ -1988,7 +1988,7 @@
       "name": "Studio Spotlights",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-spotlights",
-      "ref": "d9eb52d03e838871678cd199004305e122e349dd",
+      "ref": "1f5cc0545e6b6f82d5c560b6336058eedcab4fab",
       "integrity": "sha256-noOkWFRXSkSZREsPDy5EbmuvXRXHH93efzHkKnLHRcw=",
       "file": "com.hereliesaz.azphalt.spotlights-1.0.0.azp",
       "bytes": 1428
@@ -1999,7 +1999,7 @@
       "name": "Video Stabilization - Action Cam",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-stabilize-actioncam",
-      "ref": "e3fe3560869515d688a9d4c44ff466f995932fc8",
+      "ref": "3919110500ba96b51afcb323364c4924567dffa7",
       "integrity": "sha256-qUooof3satYbrsrVDo8wkVf5zM5YSO2dJaG5oIxm8e0=",
       "file": "com.hereliesaz.azphalt.stabilize-actioncam-1.0.0.azp",
       "bytes": 1443
@@ -2010,7 +2010,7 @@
       "name": "Video Stabilization",
       "kind": "code",
       "repo": "HereLiesAz/azphalt-stabilizer",
-      "ref": "cf7c6998bbd1ae8fc47feaa21c068db8014f6c34",
+      "ref": "8e92719048fab10325dc604aae53bb8c53f84c28",
       "integrity": "sha256-xm81gIx8Jd3RqUx4Ppkes4ttOmNEsp0xrlQc0rL5Vzg=",
       "file": "com.hereliesaz.azphalt.stabilizer-1.0.0.azp",
       "bytes": 14298
@@ -2021,7 +2021,7 @@
       "name": "Stencil Layers",
       "kind": "code",
       "repo": "HereLiesAz/azphalt-stencil-layers",
-      "ref": "c6c4a756bc6c29fbffd92d177b290032f251226e",
+      "ref": "065b931e3b0c8e241189206c11c32b0383650bd9",
       "integrity": "sha256-7r4pAbvksokmv2u2Kdd92aaHr0vTS2ecoeohWwDYHR8=",
       "file": "com.hereliesaz.azphalt.stencil-layers-1.0.0.azp",
       "bytes": 14881
@@ -2032,7 +2032,7 @@
       "name": "Subject Orbit",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-subject-orbit",
-      "ref": "585643e1931577ef9c4fe828b8f6feaaaa657419",
+      "ref": "1a1272124cf049de9d440a0c684aca92180a3293",
       "integrity": "sha256-2oaDENd20dQbO80OPBjLcNYLm6KKH8Sg+dSMoHOvOYc=",
       "file": "com.hereliesaz.azphalt.subject-orbit-1.0.0.azp",
       "bytes": 1485
@@ -2043,7 +2043,7 @@
       "name": "Subject Tracking",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-subject-track",
-      "ref": "982ea5a203e299281dc699c61b7186c6c09fcc01",
+      "ref": "30487d2fcde1cb193a4030142e7263fad12a937b",
       "integrity": "sha256-NDwY+HUsyIfUZ0jh0iFtM8xa6K1BIQBEGgmByhcbYr4=",
       "file": "com.hereliesaz.azphalt.subject-track-2.0.0.azp",
       "bytes": 1325
@@ -2087,7 +2087,7 @@
       "name": "Terrain Puddle Reflection",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-terrain-puddle",
-      "ref": "1de30268aa3136cc56c4645404ac6c40d77608ef",
+      "ref": "4badae28831ed7c0db8a0cf9951cb618d41fb980",
       "integrity": "sha256-xmIKvDJfg1pokVNgBBbIQPXmHNLdmMmDzkmr+jLTr10=",
       "file": "com.hereliesaz.azphalt.terrain-puddle-1.0.0.azp",
       "bytes": 1391
@@ -2098,7 +2098,7 @@
       "name": "Timecode",
       "kind": "code",
       "repo": "HereLiesAz/azphalt-timecode",
-      "ref": "c81a5c51685025dda6698167144e5342a054b08c",
+      "ref": "4238817e7d4c0240ee1ed0d16f8e7eaeb27f4ce5",
       "integrity": "sha256-0GJsbpF0rjkD5mxXZPs0HUGi01rGq9RW53c50WpNfEA=",
       "file": "com.hereliesaz.azphalt.timecode-1.0.0.azp",
       "bytes": 14354
@@ -2109,7 +2109,7 @@
       "name": "Tremble (High Arousal)",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-tremble-arousal",
-      "ref": "35cbd548224b27bed0d13871890154f594aea388",
+      "ref": "70aae2af38bead4369e760293c896ac59a6184c9",
       "integrity": "sha256-J3wwTnj8atnG3qXDfxxI1j5QW93Qqz+NjkSjGFJDHuw=",
       "file": "com.hereliesaz.azphalt.tremble-arousal-1.2.0.azp",
       "bytes": 1454
@@ -2120,7 +2120,7 @@
       "name": "Video Stabilization - Tripod Mode",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-tripod-stabilizer",
-      "ref": "c002ca6943d5e662e06ed42fb634b37a7a27f975",
+      "ref": "0eb03158135a2e8a85d007369b168ee48ec6e067",
       "integrity": "sha256-cPwPzbLB4O9jz0yGzAFTjwg1rtaByp2ys4UeURgWCy4=",
       "file": "com.hereliesaz.azphalt.tripod-stabilizer-1.0.0.azp",
       "bytes": 1456
@@ -2131,7 +2131,7 @@
       "name": "Typewriter",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-typewriter",
-      "ref": "93a8edaa92e109648558fb1f07e7162f8db51ba9",
+      "ref": "e3abdf82703ab8c1b118d7aeb1a5eeaac4e99753",
       "integrity": "sha256-2MJvmSqHgCwapj2i52ERVabDji6IB4rfJF4S/shjHto=",
       "file": "com.hereliesaz.azphalt.typewriter-1.2.0.azp",
       "bytes": 1338
@@ -2142,7 +2142,7 @@
       "name": "Typewriter Cursor",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-typewriter-cursor",
-      "ref": "521c1d0242fdaf002ea5820ed9cf81b8616148ff",
+      "ref": "62dd26b5f506f4c851aa17ae95375c039b6e15ee",
       "integrity": "sha256-YIMfxchLFoZztVXUaWa2uqAtYl3p4t/qwekY3vcpF7w=",
       "file": "com.hereliesaz.azphalt.typewriter-cursor-1.2.0.azp",
       "bytes": 1410
@@ -2153,7 +2153,7 @@
       "name": "UltraFace",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-ultraface",
-      "ref": "9332e82767328b84cc1f8321e7262583084b2e5f",
+      "ref": "5ade31047c30cb09626b36049dc83e16bd83cff9",
       "integrity": "sha256-H9l0NLLEP54H3WZLgQMe9l/cHGLvyTPSJBQpaunyitQ=",
       "file": "com.hereliesaz.azphalt.ultraface-1.0.0.azp",
       "bytes": 1488
@@ -2164,7 +2164,7 @@
       "name": "VHS Retro",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-vhs-retro",
-      "ref": "10792c57ceb495dacb41c6d0d5bd5d2c3af8c346",
+      "ref": "fa3d9c073be53742618b535373d902e80573bb9d",
       "integrity": "sha256-1NmE/fUh676k5+4dRbRBiS6kvXEdyTLygvR8mecR6D0=",
       "file": "com.hereliesaz.azphalt.vhs-retro-1.0.0.azp",
       "bytes": 2345
@@ -2175,7 +2175,7 @@
       "name": "Vintage Grain & Halation",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-vintage-grain-halation",
-      "ref": "3ff7fa8f9f7859f308b21b5eebb9e027617492b2",
+      "ref": "db0e65ac4d014a11d94d728387bb5f705b4fdced",
       "integrity": "sha256-TMtOFCmSWAhSP+Zb4ZT2c3vgmmBCm2DiZkVi5ZcN+OU=",
       "file": "com.hereliesaz.azphalt.vintage-grain-halation-1.0.0.azp",
       "bytes": 2349
@@ -2186,7 +2186,7 @@
       "name": "Volume Bulge",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-volume-bulge",
-      "ref": "550e568ddb8f003c7f09771e0ed447f53848c131",
+      "ref": "31f137b53bfbf13f35d478def3da107ac9363bdd",
       "integrity": "sha256-Z5jxdMM+XGt6PdH75tOGcSfOsSF2ioJNXyBHYuf1FLk=",
       "file": "com.hereliesaz.azphalt.volume-bulge-2.0.0.azp",
       "bytes": 1396
@@ -2197,7 +2197,7 @@
       "name": "Warp Flow Transition",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-warpflow",
-      "ref": "9cf76b5de23975c4702cfcc3fac60da574d7a57c",
+      "ref": "0f7ed97b685065dc6e6f58d5ff6a07173cc2ecc7",
       "integrity": "sha256-hjpA6KXEvls0rPdtsd/0udWWoIPojjBy2FHa7lEhieg=",
       "file": "com.hereliesaz.azphalt.warpflow-1.0.0.azp",
       "bytes": 1396
@@ -2208,7 +2208,7 @@
       "name": "WeSpeaker",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-wespeaker",
-      "ref": "b2d8063fd41a87bafebefc78c9250cd7faa1c375",
+      "ref": "60b32dac64aba3dee8720f2f797ac5d0e0d58d6e",
       "integrity": "sha256-OjG9WJV25l78lCGtzCywzUHRA5kIqO9IJ3sakeezxVk=",
       "file": "com.hereliesaz.azphalt.wespeaker-1.0.0.azp",
       "bytes": 1434
@@ -2219,7 +2219,7 @@
       "name": "Whisper",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-whisper",
-      "ref": "04375ae360533e98530e09b39f552d918d3da457",
+      "ref": "89d2d3ec0d91fad08b6e45f8b0a6ceabaf8bc905",
       "integrity": "sha256-5MqNVmgafduSR+0Zcqma/L5yYnE8+WCqSUousSuAaLM=",
       "file": "com.hereliesaz.azphalt.whisper-1.1.0.azp",
       "bytes": 1550
@@ -2230,7 +2230,7 @@
       "name": "Whisper Blur",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-whisper-blur",
-      "ref": "32493af9812643e5d6a18ec73d036cb49c712b0d",
+      "ref": "be2bcc67a805245854dede3b768107a991e3d740",
       "integrity": "sha256-+txxQlXPAECiDhBQ1K0XqCpyJORv3ufz2xZYHJ++Yms=",
       "file": "com.hereliesaz.azphalt.whisper-blur-2.0.0.azp",
       "bytes": 1346
@@ -2241,7 +2241,7 @@
       "name": "Word Stagger",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-word-stagger",
-      "ref": "a10896ff616108fd9428d171e4ba7e1779820fa9",
+      "ref": "3be7bc60ecfa3951d059ebb03e73af04b6eccbe4",
       "integrity": "sha256-PhWMkAyuqz5QNZUNT9yVfdVNPFSxqPyaERvzKnakbuw=",
       "file": "com.hereliesaz.azphalt.word-stagger-1.2.0.azp",
       "bytes": 1381
@@ -2252,7 +2252,7 @@
       "name": "YAMNet",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-yamnet",
-      "ref": "1727f1c9a7567e77d74accc1bfbecbf4a4a615d1",
+      "ref": "cd853cba837f8336fa15c349bc88f51fe4c87cc1",
       "integrity": "sha256-LJVBPzM24lXGde5LnRftVto4hrhD54zLcMDJRtrpRTA=",
       "file": "com.hereliesaz.azphalt.yamnet-1.0.0.azp",
       "bytes": 1475
@@ -2263,7 +2263,7 @@
       "name": "Yell Shake",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-yell-shake",
-      "ref": "2682827c350b58441168faec27024ec0ede0caed",
+      "ref": "35d94475cf43dfd07c8b9a85c7b18e6c1b8328ac",
       "integrity": "sha256-Az0kJSOZe7iXfgcF+LyplgbpR8OU5ViaOqvYJ9maiOw=",
       "file": "com.hereliesaz.azphalt.yell-shake-2.0.0.azp",
       "bytes": 1391
@@ -2274,7 +2274,7 @@
       "name": "AI Z-Depth Compositor",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-zdepth",
-      "ref": "12d5d8a0a9e158b865189c3432f9d65d6334a567",
+      "ref": "e0e0f2c9dc1bdca1d19b230be3f2f49defc95806",
       "integrity": "sha256-TggoREhLi51okFKfv2HESk++s8iNhM88WKjy0RloFkU=",
       "file": "com.hereliesaz.azphalt.zdepth-1.0.0.azp",
       "bytes": 1433
@@ -2285,7 +2285,7 @@
       "name": "Zoom Punch",
       "kind": "asset",
       "repo": "HereLiesAz/azphalt-zoom-punch",
-      "ref": "a2b489622e7fb5b22619fc66c894d9917f0fb9fc",
+      "ref": "f5bc553289b9abb24d10835cdd6132dd1a9f65f1",
       "integrity": "sha256-7OLGpAiolFisgzKZvuJJ74G+4bRms5vaxAmHhmvJxaQ=",
       "file": "com.hereliesaz.azphalt.zoom-punch-1.0.0.azp",
       "bytes": 2281
