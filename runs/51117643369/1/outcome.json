@@ -1,0 +1,24 @@
+{
+  "repository": "HereLiesAz/azphalt",
+  "repository_id": "1296954472",
+  "workflow_path": ".github/workflows/app-release.yml",
+  "execution_repository": "HereLiesAz/workflows",
+  "run_id": "51117643369",
+  "attempt": "1",
+  "created_at": "2026-12-22T17:03:30Z",
+  "conclusion": "failure",
+  "target_sha": "04d19e2efdf84c8cbcb575d4597964b9c133e406",
+  "target_ref": "main",
+  "event": "workflow_dispatch",
+  "archive": {
+    "status": "complete",
+    "bytes": 288800,
+    "parts": [
+      {
+        "name": "logs.zip",
+        "bytes": 288800,
+        "sha": "c7611fe8360e0bef35cffa83d8d05a2613f974c1"
+      }
+    ]
+  }
+}
