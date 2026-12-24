@@ -42,6 +42,8 @@ export interface AzpInput {
   payload: Record<string, Uint8Array>;
   /** SPDX-identified license text; written as the required `LICENSE` entry. */
   license: string;
+  /** ZIP compression level (0 stores bytes; 1–9 compresses). Defaults to 6. */
+  compressionLevel?: number;
 }
 
 export interface WriteResult {
@@ -69,7 +71,11 @@ export function writeAzp(input: AzpInput): WriteResult {
 
   const sorted: Record<string, Uint8Array> = {};
   for (const key of Object.keys(entries).sort()) sorted[key] = entries[key];
-  return { azp: zipSync(sorted, { mtime: EPOCH }), manifest };
+  const compressionLevel = input.compressionLevel ?? 6;
+  if (!Number.isInteger(compressionLevel) || compressionLevel < 0 || compressionLevel > 9) {
+    throw new RangeError("compressionLevel must be an integer from 0 through 9");
+  }
+  return { azp: zipSync(sorted, { mtime: EPOCH, level: compressionLevel }), manifest };
 }
 
 export interface ReadResult {
@@ -167,8 +173,14 @@ export interface VerifyResult {
   signed: boolean;
 }
 
+/** @internal Verification result with the already-decoded contents for callers that inspect the package. */
+export interface DetailedVerifyResult extends VerifyResult {
+  manifest?: Manifest;
+  payload?: Record<string, Uint8Array>;
+}
+
 /** Verify archive integrity, kind-specific structure, and optional Ed25519 signature. */
-export function verifyAzp(bytes: Uint8Array): VerifyResult {
+export function verifyAzpDetailed(bytes: Uint8Array): DetailedVerifyResult {
   const errors: string[] = [];
   let signed = false;
 
@@ -213,7 +225,7 @@ export function verifyAzp(bytes: Uint8Array): VerifyResult {
 
   if (!manifest.files || typeof manifest.files !== "object" || Array.isArray(manifest.files)) {
     errors.push("manifest.files is missing");
-    return { ok: false, errors, signed };
+    return { ok: false, errors, signed, manifest, payload };
   }
   for (const [path, want] of Object.entries(manifest.files)) {
     if (unsafePathReason(path)) {
@@ -286,7 +298,13 @@ export function verifyAzp(bytes: Uint8Array): VerifyResult {
     }
   }
 
-  return { ok: errors.length === 0, errors, signed };
+  return { ok: errors.length === 0, errors, signed, manifest, payload };
+}
+
+/** Verify a package without exposing its decoded contents. */
+export function verifyAzp(bytes: Uint8Array): VerifyResult {
+  const { ok, errors, signed } = verifyAzpDetailed(bytes);
+  return { ok, errors, signed };
 }
 
 export { unsafePathReason, isUnsafePath } from "./paths.js";
