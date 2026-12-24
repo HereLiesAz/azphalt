@@ -1,6 +1,6 @@
 import { describe, it, expect } from "vitest";
 import { unzipSync, zipSync } from "fflate";
-import { writeAzp, readAzp, verifyAzp, digest } from "../src/index";
+import { writeAzp, readAzp, verifyAzp, verifyAzpDetailed, digest } from "../src/index";
 
 const license = "MIT License\n\nCopyright (c) 2026 Az\n";
 
@@ -226,5 +226,19 @@ describe("azp", () => {
       license,
     };
     expect(writeAzp(input).azp).toEqual(writeAzp(input).azp);
+  });
+
+  it("supports uncompressed validation archives and exposes verified contents to the scanner", () => {
+    const payload = { "assets/large.txt": new TextEncoder().encode("payload ".repeat(2048)) };
+    const { azp } = writeAzp({
+      manifest: { ...base, id: "com.hereliesaz.fast-validation", name: "Fast validation" },
+      payload,
+      license,
+      compressionLevel: 0,
+    });
+    const verified = verifyAzpDetailed(azp);
+    expect(verified.ok).toBe(true);
+    expect(verified.manifest?.id).toBe("com.hereliesaz.fast-validation");
+    expect(new TextDecoder().decode(verified.payload?.["assets/large.txt"])).toBe("payload ".repeat(2048));
   });
 });
