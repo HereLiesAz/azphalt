@@ -71,7 +71,7 @@ export function writeAzp(input: AzpInput): WriteResult {
 
   const sorted: Record<string, Uint8Array> = {};
   for (const key of Object.keys(entries).sort()) sorted[key] = entries[key];
-  const compressionLevel = input.compressionLevel ?? 6;
+  const compressionLevel = (input.compressionLevel ?? 6) as NonNullable<AzpInput["compressionLevel"]>;
   if (!Number.isInteger(compressionLevel) || compressionLevel < 0 || compressionLevel > 9) {
     throw new RangeError("compressionLevel must be an integer from 0 through 9");
   }
