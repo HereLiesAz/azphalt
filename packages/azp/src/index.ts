@@ -75,7 +75,7 @@ export function writeAzp(input: AzpInput): WriteResult {
   if (!Number.isInteger(compressionLevel) || compressionLevel < 0 || compressionLevel > 9) {
     throw new RangeError("compressionLevel must be an integer from 0 through 9");
   }
-  return { azp: zipSync(sorted, { mtime: EPOCH, level: compressionLevel }), manifest };
+  return { azp: zipSync(sorted, { mtime: EPOCH, level: compressionLevel as 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 }), manifest };
 }
 
 export interface ReadResult {
