@@ -1,0 +1,24 @@
+{
+  "repository": "HereLiesAz/azphalt",
+  "repository_id": "1296954472",
+  "workflow_path": ".github/workflows/registry-sync.yml",
+  "execution_repository": "HereLiesAz/workflows",
+  "run_id": "51788851197",
+  "attempt": "1",
+  "created_at": "2026-12-25T12:59:44Z",
+  "conclusion": "success",
+  "target_sha": "5e9aa1a62bcb602f9b84dd45cd34b0a6c4567491",
+  "target_ref": "main",
+  "event": "workflow_dispatch",
+  "archive": {
+    "status": "complete",
+    "bytes": 79062,
+    "parts": [
+      {
+        "name": "logs.zip",
+        "bytes": 79062,
+        "sha": "3d604d03cb8f910f99390960224760b60c45fd6e"
+      }
+    ]
+  }
+}
