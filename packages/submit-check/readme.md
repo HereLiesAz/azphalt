@@ -10,7 +10,7 @@ For each `submissions/<id>/` folder:
 - required manifest fields are present (`azphalt`, `name`, `version`, `kind`, `license`, `compat`), `kind`/`version` are well-formed, and a `LICENSE` file exists;
 - `targetApps`, if present, is an array of strings;
 - every payload `path` the manifest references exists in the folder (or a heavy asset uses `path: ""` + `remoteUrl`);
-- the folder packages into a **valid `.azp`** — `writeAzp` + `verifyAzp` (catches unsafe paths, digest mismatches, malformed containers).
+- the folder packages into a **valid `.azp`** — the registry security sweep performs integrity verification and manifest checks on the same decoded archive (catches unsafe paths, digest mismatches, malformed containers). Validation-only archives use ZIP store mode; normal `writeAzp` calls retain their compressed default.
 
 ## Use
 
