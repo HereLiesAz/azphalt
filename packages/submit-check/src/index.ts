@@ -6,7 +6,7 @@
  */
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { basename, join } from "node:path";
-import { writeAzp, verifyAzp } from "@azphalt/azp";
+import { writeAzp } from "@azphalt/azp";
 import { scanPackage } from "@azphalt/registry";
 import type { Manifest } from "@azphalt/azdk";
 
@@ -131,14 +131,19 @@ export function validateSubmission(dir: string): SubmissionResult {
     try {
       const { files: _drop, ...clean } = manifest as Manifest;
       const license = readFileSync(join(dir, "LICENSE"), "utf8");
-      const { azp } = writeAzp({ manifest: clean, payload, license });
-      const v = verifyAzp(azp);
-      if (!v.ok) errors.push(...v.errors.map((e) => `verifyAzp: ${e}`));
-      else {
-        // The same security sweep the registry runs at publish: a submission carrying a literal
-        // credential or an off-contract capability must fail here, not later at publish time.
-        const scan = scanPackage(azp);
-        for (const c of scan.checks) if (c.verdict === "block") errors.push(`sweep ${c.id}: ${c.detail ?? "blocked"}`);
+      // This package exists only for validation, not distribution. Store entries without compression:
+      // hashing and verification still inspect every byte, but CI avoids spending CPU compressing large
+      // source/model payloads that are immediately decompressed again.
+      const { azp } = writeAzp({ manifest: clean, payload, license, compressionLevel: 0 });
+      // scanPackage performs the single integrity verification and reuses its decoded contents.
+      const scan = scanPackage(azp);
+      for (const c of scan.checks) {
+        if (c.verdict !== "block") continue;
+        if (c.id === "container") {
+          errors.push(...(c.detail ?? "invalid package").split("; ").map((e) => `verifyAzp: ${e}`));
+        } else {
+          errors.push(`sweep ${c.id}: ${c.detail ?? "blocked"}`);
+        }
       }
     } catch (e) {
       errors.push(`packaging failed: ${(e as Error).message}`);
