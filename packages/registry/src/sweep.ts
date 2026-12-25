@@ -7,7 +7,7 @@
  * Pure and store-free: `scanPackage(bytes, opts)` → {@link ScanReport}. The registry runs it in
  * `publish`; an author can run it pre-submit.
  */
-import { digest, readAzp, verifyAzp } from "@azphalt/azp";
+import { digest, verifyAzpDetailed } from "@azphalt/azp";
 import type { Capability, Manifest } from "@azphalt/azdk";
 
 export type ScanVerdict = "pass" | "flag" | "block";
@@ -139,7 +139,7 @@ function capabilityAudit(manifest: Manifest): ScanCheck {
 export function scanPackage(azpBytes: Uint8Array, opts: ScanOptions = {}): ScanReport {
   const checks: ScanCheck[] = [];
 
-  const verified = verifyAzp(azpBytes);
+  const verified = verifyAzpDetailed(azpBytes);
   checks.push(
     verified.ok
       ? { id: "container", verdict: "pass" }
@@ -150,14 +150,8 @@ export function scanPackage(azpBytes: Uint8Array, opts: ScanOptions = {}): ScanR
     checks.push({ id: "denylist-digest", verdict: "block", detail: "container digest is denylisted" });
   }
 
-  // Parse once; container check already blocked a corrupt package, so this is best-effort.
-  let manifest: Manifest | undefined;
-  let payload: Record<string, Uint8Array> | undefined;
-  try {
-    ({ manifest, payload } = readAzp(azpBytes));
-  } catch {
-    /* handled by the container check */
-  }
+  // Reuse the manifest and payload decoded by verification; do not unzip the same archive again.
+  const { manifest, payload } = verified;
 
   if (manifest) {
     checks.push(secretScan(manifest));

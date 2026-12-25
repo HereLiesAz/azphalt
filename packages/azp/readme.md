@@ -15,6 +15,8 @@ verifyAzp(azp).ok;        // integrity check (+ signature, if present)
 readAzp(azp).manifest;    // parse without verifying
 ~~~
 
+`writeAzp` defaults to compression level 6. Transient validation pipelines may pass `compressionLevel: 0` to store entries without compression; integrity digests and verification are unchanged. Valid levels are 0 through 9.
+
 ## Signing
 
 `writeAzp` produces an **unsigned** package. `signAzp` adds a detached Ed25519 `signature.json` over
