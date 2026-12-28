@@ -5,6 +5,8 @@
 # central-run-tracker: HereLiesAz/workflows
 name: Sync registry from extension repos
 on:
+  # The generated target tracker dispatches this central workflow through the OIDC gateway
+  # before it polls for the matching central check run; no manual input form is required.
   # Instant path: an extension repo posts a repository_dispatch after its own PR merges.
   #   curl -X POST -H "Authorization: Bearer $TOKEN" \
   #        -H "Accept: application/vnd.github+json" \
