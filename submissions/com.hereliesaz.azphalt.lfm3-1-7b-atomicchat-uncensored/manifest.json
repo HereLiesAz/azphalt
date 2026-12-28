@@ -1,0 +1,45 @@
+{
+  "azphalt": "0.1",
+  "id": "com.hereliesaz.azphalt.lfm3-1-7b-atomicchat-uncensored",
+  "name": "LFM3-1.7B AtomicChat Uncensored AD-Q4_K_M",
+  "version": "1.0.0",
+  "kind": "asset",
+  "license": "LicenseRef-LFM-Open-1.0",
+  "compat": ">=0.1",
+  "author": "HereLiesAz",
+  "description": "On-device LFM3-1.7B safety-ablated text-generation model in AtomicChat's AD-Q4_K_M GGUF quantization for CPU-first llama.cpp inference. Based on Liquid AI LFM3-1.7B; AtomicChat applies a projected rank-1 LoRA abliteration (W*=2.0) and AD quantization. LFM Open License v1.0 applies, including its $10M annual-revenue commercial-use threshold.",
+  "assets": [
+    {
+      "type": "model",
+      "role": "text-generation",
+      "path": "",
+      "remoteUrl": "https://huggingface.co/AtomicChat/LFM3-1.7B-Uncensored-GGUF/resolve/8851ef23eecf16f8d1bae46408cccd4249284bad/LFM3-1.7B-Uncensored-AD-Q4_K_M.gguf",
+      "checksum": "sha256-b22df65673b54ed326f18f74826d76f3b65dadc237ffd6306cd52be04544827d",
+      "byteSize": 1132208000,
+      "requirements": {
+        "runtime": "llama.cpp",
+        "quantization": "q4_k_m",
+        "accelerator": "cpu",
+        "minRamMB": 4096
+      },
+      "modelLicense": {
+        "spdx": "LicenseRef-LFM-Open-1.0",
+        "attributionRequired": true,
+        "attribution": "LFM3-1.7B © Liquid AI; safety abliteration and AD-Q4_K_M GGUF quantization by AtomicChat. LFM Open License v1.0.",
+        "url": "https://huggingface.co/LiquidAI/LFM3-1.7B/raw/main/LICENSE",
+        "sourceUrl": "https://huggingface.co/AtomicChat/LFM3-1.7B-Uncensored-GGUF"
+      },
+      "tags": [
+        "llm",
+        "text-generation",
+        "agent",
+        "tool-calling",
+        "abliterated",
+        "uncensored",
+        "gguf",
+        "ad-q4_k_m",
+        "cpu"
+      ]
+    }
+  ]
+}
