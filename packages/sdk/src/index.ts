@@ -234,11 +234,11 @@ export interface RemoteModelFileMember {
  */
 export interface ModelRequirements {
   /** Target runtime. Open union — the blessed values autocomplete, any string is valid. */
-  runtime?: "onnxruntime" | "tflite" | "litert" | "sherpa-onnx" | (string & {});
+  runtime?: "llama.cpp" | "onnxruntime" | "tflite" | "litert" | "sherpa-onnx" | (string & {});
   /** Minimum runtime format version — an ONNX opset / TFLite schema floor, e.g. `">=17"`. */
   formatVersion?: string;
   /** Delivered weights' quantization. */
-  quantization?: "float32" | "float16" | "int8" | "dynamic" | (string & {});
+  quantization?: "float32" | "float16" | "int8" | "dynamic" | "q4_k_m" | "q5_k_m" | "q8_0" | "bf16" | "fp16" | (string & {});
   /** Required accelerator: `"cpu"` (runs anywhere) | `"gpu"` | `"nnapi"` | `"coreml"` | `"qnn"`. */
   accelerator?: "cpu" | "gpu" | "nnapi" | "coreml" | "qnn" | (string & {});
   /** Minimum device RAM in MB, so a host can warn before install rather than OOM after. */

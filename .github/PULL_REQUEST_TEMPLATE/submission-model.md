@@ -1,5 +1,5 @@
 <!--
-  Store submission — AI MODEL asset (onnx | tflite | litert | sherpa-bundle).
+  Store submission — AI MODEL asset (onnx | tflite | litert | sherpa-bundle | generic GGUF via llama.cpp).
   Models are usually large: prefer the remote-header pattern over bundling.
   See submissions/README.md and spec/extension-manifest.md § Remote Assets.
 -->
@@ -13,7 +13,7 @@ Delivering an on-device model as a signed `.azp`. A model is an **asset** (`kind
 - **name:**
 - **version (semver):** `1.0.0`
 - **license (SPDX):** e.g. `Apache-2.0` (models often are **not** MIT — use the real one)
-- **model format:** `onnx` / `tflite` / `litert` / `sherpa-bundle`
+- **model format:** `onnx` / `tflite` / `litert` / `sherpa-bundle` / `model` (e.g. GGUF with `llama.cpp`)
 - **role:** e.g. `depth`, `object-detection`, `speech-to-text`
 - **delivery:** remote header (recommended for >a few MB) / bundled
 - **byteSize:** …
@@ -21,7 +21,8 @@ Delivering an on-device model as a signed `.azp`. A model is an **asset** (`kind
 
 ## Compliance checklist
 
-- [ ] `kind` is `"asset"`; each model `assets[]` entry has a model `type` (`onnx` / `tflite` / `litert` / `sherpa-bundle`).
+- [ ] `kind` is `"asset"`; each model `assets[]` entry has a model `type` (`onnx` / `tflite` / `litert` / `sherpa-bundle` / generic `model`).
+- [ ] For GGUF, use `type: "model"`, `role: "text-generation"`, and `requirements.runtime: "llama.cpp"`; do not submit it as `kind: "llm"` (that kind is off-device).
 - [ ] The folder is named **exactly** `<manifest.id>` (reverse-DNS).
 - [ ] Required fields present: `azphalt`, `id`, `name`, `version` (semver), `kind`, `license`, `compat`. **No** `files` field.
 - [ ] A `LICENSE` file is present and reflects the model's **actual** license and any upstream weights' terms.
@@ -57,6 +58,10 @@ Delivering an on-device model as a signed `.azp`. A model is an **asset** (`kind
   ]
 }
 ~~~
+
+For a GGUF model, the asset entry uses `"type": "model"`, `"role": "text-generation"`, and
+`"requirements": { "runtime": "llama.cpp", "quantization": "q4_k_m", "accelerator": "cpu", "minRamMB": 4096 }`.
+The remote payload is a single `.gguf` file and still uses `path: ""`, `remoteUrl`, `checksum`, and `byteSize`.
 
 Folder layout (remote-header model, nothing heavy bundled):
 

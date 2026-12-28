@@ -216,9 +216,9 @@ A model asset MAY carry an optional **`requirements`** block — the numbers a h
   "type": "onnx",
   "role": "subject-segmentation",
   "requirements": {
-    "runtime": "onnxruntime",   // "onnxruntime" | "tflite" | "litert" | "sherpa-onnx"
+    "runtime": "llama.cpp",      // "llama.cpp" | "onnxruntime" | "tflite" | "litert" | "sherpa-onnx"
     "formatVersion": ">=17",    // ONNX opset / TFLite schema floor
-    "quantization": "int8",     // "float32" | "float16" | "int8" | "dynamic"
+    "quantization": "q4_k_m",   // "float32" | "float16" | "int8" | "dynamic" | "q4_k_m" | "q5_k_m" | "q8_0" | "bf16" | "fp16"
     "accelerator": "cpu",       // "cpu" (runs anywhere) | "gpu" | "nnapi" | "coreml" | "qnn"
     "minRamMB": 512
   }

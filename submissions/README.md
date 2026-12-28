@@ -12,7 +12,7 @@ Every submission uses a PR template whose checklist maps one-to-one to the CI co
 |---|---|
 | A pack of data assets (brush, LUT, pattern, shader, transition, font, audio, …) | [`submission-asset.md`](../.github/PULL_REQUEST_TEMPLATE/submission-asset.md) |
 | A code extension (filter / tool / command / transition) | [`submission-code.md`](../.github/PULL_REQUEST_TEMPLATE/submission-code.md) |
-| An AI model (`onnx` / `tflite` / `litert` / `sherpa-bundle`) | [`submission-model.md`](../.github/PULL_REQUEST_TEMPLATE/submission-model.md) |
+| An AI model (`onnx` / `tflite` / `litert` / `sherpa-bundle` / GGUF via `llama.cpp`) | [`submission-model.md`](../.github/PULL_REQUEST_TEMPLATE/submission-model.md) |
 | Anything else, or a `mixed` package | [`submission.md`](../.github/PULL_REQUEST_TEMPLATE/submission.md) (default) |
 
 Example: `…/compare/main...your-branch?template=submission-code.md&expand=1`. Each template also carries a copy-paste starter `manifest.json` for that type.

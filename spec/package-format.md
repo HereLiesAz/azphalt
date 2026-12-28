@@ -85,6 +85,7 @@ Each asset `type` (defined in `extension-manifest.md § assets`) pins the byte f
 | `surface` | **JSON** — see [§ Surface format](#surface-format) |
 | `template` | **JSON** layout referencing bundled `image`/`vector` assets, with fillable slots under `params` |
 | `tflite`, `litert`, `onnx`, `sherpa-bundle` | the model's **native** file(s) (`.tflite` / `.onnx` / …); large or multi-part models use the remote-asset / multi-file patterns in `extension-manifest.md § assets` |
+| `model` | a host-defined on-device model format; the asset's `requirements.runtime` and host contract identify the engine. For `llama.cpp`, the native file is **GGUF** (`.gguf`) and should normally use the checksum-pinned remote-asset pattern. |
 
 **Static SVG profile (`vector`).** A `vector` asset is a self-contained SVG document: **no** `<script>`, **no** active/interactive elements (`<foreignObject>`, `<iframe>`, `<embed>`, `<object>` — `<foreignObject>` in particular can embed arbitrary HTML/XHTML that slips past a naive `<script>` filter), **no** event-handler attributes (`onload`, `on*`), **no** external or remote references (`<image href="http…">`, external `<use>`, CSS `@import`, web-font URLs) — any raster it embeds MUST be a `data:` URI. A host MUST render it as inert graphics and MUST NOT execute script or fetch anything it references.
 

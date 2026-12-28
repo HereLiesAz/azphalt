@@ -1,0 +1,36 @@
+{
+  "azphalt": "0.1",
+  "id": "com.hereliesaz.azphalt.lfm3-1-7b-abliterated",
+  "name": "LFM3-1.7B Abliterated Q4_K_M",
+  "version": "1.0.0",
+  "kind": "asset",
+  "license": "LicenseRef-LFM-Open-1.0",
+  "compat": ">=0.1",
+  "author": "HereLiesAz",
+  "description": "On-device LFM3-1.7B abliterated text-generation model in imatrix Q4_K_M GGUF format for CPU-first llama.cpp inference. Derived from the FrostWolfAI abliterated checkpoint and quantized by mradermacher. LFM Open License v1.0 applies, including its $10M annual-revenue commercial-use threshold.",
+  "assets": [
+    {
+      "type": "model",
+      "role": "text-generation",
+      "path": "",
+      "remoteUrl": "https://huggingface.co/mradermacher/LFM3-1.7B-abliterated-i1-GGUF/resolve/main/LFM3-1.7B-abliterated.i1-Q4_K_M.gguf",
+      "checksum": "sha256-6422e74cb82823cfd629589b28bddd83b841c534622bc93fa34ab37f1d46a1e4",
+      "byteSize": 1099628768,
+      "supportsRange": true,
+      "requirements": {
+        "runtime": "llama.cpp",
+        "quantization": "q4_k_m",
+        "accelerator": "cpu",
+        "minRamMB": 4096
+      },
+      "modelLicense": {
+        "spdx": "LicenseRef-LFM-Open-1.0",
+        "attributionRequired": true,
+        "attribution": "LFM3-1.7B © Liquid AI; abliteration by FrostWolfAI; GGUF quantization by mradermacher. LFM Open License v1.0.",
+        "url": "https://huggingface.co/LiquidAI/LFM3-1.7B/raw/main/LICENSE",
+        "sourceUrl": "https://huggingface.co/mradermacher/LFM3-1.7B-abliterated-i1-GGUF"
+      },
+      "tags": ["llm", "text-generation", "agent", "tool-calling", "abliterated", "gguf", "q4_k_m", "cpu"]
+    }
+  ]
+}
