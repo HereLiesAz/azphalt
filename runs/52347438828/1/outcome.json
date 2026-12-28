@@ -1,0 +1,24 @@
+{
+  "repository": "HereLiesAz/azphalt",
+  "repository_id": "1296954472",
+  "workflow_path": ".github/workflows/ci.yml",
+  "execution_repository": "HereLiesAz/workflows",
+  "run_id": "52347438828",
+  "attempt": "1",
+  "created_at": "2026-12-28T17:26:54Z",
+  "conclusion": "failure",
+  "target_sha": "56bfadc58fed47b1a215dbb322767ad17ceb1c27",
+  "target_ref": "feat/lfm3-abliterated-gguf-model",
+  "event": "workflow_dispatch",
+  "archive": {
+    "status": "complete",
+    "bytes": 125186,
+    "parts": [
+      {
+        "name": "logs.zip",
+        "bytes": 125186,
+        "sha": "c03da85ae9f164e7ce0c83b4cf6b730da6ade775"
+      }
+    ]
+  }
+}
