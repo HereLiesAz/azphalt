@@ -1,0 +1,10 @@
+Upstream model attribution
+
+- Base model: Liquid AI, LFM3-1.7B, under LFM Open License v1.0.
+- Abliterated checkpoint: FrostWolfAI/LFM3-1.7B-abliterated.
+- GGUF conversion and imatrix Q4_K_M quantization: mradermacher/LFM3-1.7B-abliterated-i1-GGUF.
+
+Source model page: https://huggingface.co/mradermacher/LFM3-1.7B-abliterated-i1-GGUF
+License: https://huggingface.co/LiquidAI/LFM3-1.7B/raw/main/LICENSE
+
+This package references the remote GGUF by SHA-256 and byte size; it does not bundle or re-host the model weights.

@@ -11,7 +11,9 @@ reference runner (the first-party `com.hereliesaz.azphalt.llm.*` packages) and a
 ## Why this exists — and why it doesn't break the moat
 
 A model asset (`extension-manifest.md § assets`) is weights a host runs **on-device**, fetched once
-through the checksum-gated `remoteUrl` pattern and then run with no network. A hosted language model
+through the checksum-gated `remoteUrl` pattern and then run with no network. For example, an LFM3
+GGUF for `llama.cpp` is `kind: "asset"`, `assets[].type: "model"`, and
+`requirements.runtime: "llama.cpp"`; it is **not** `kind: "llm"`. A hosted language model
 is the opposite: it *is* a network endpoint, and self-containment (`package-format.md`) forbids an
 asset from making a host reach the network. So an off-device model **cannot be a model asset**, and
 this spec does not try to make it one.
