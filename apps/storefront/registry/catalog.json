@@ -938,6 +938,17 @@
       "bytes": 14299
     },
     {
+      "id": "com.hereliesaz.azphalt.lfm3-1-7b-abliterated",
+      "version": "1.0.0",
+      "name": "LFM3-1.7B Abliterated Q4_K_M",
+      "kind": "asset",
+      "repo": "(local)",
+      "ref": "(local)",
+      "integrity": "sha256-nQz5guwXKUlJLMup+7S5d2C2FXDLW8frC61Re31P3HE=",
+      "file": "com.hereliesaz.azphalt.lfm3-1-7b-abliterated-1.0.0.azp",
+      "bytes": 6782
+    },
+    {
       "id": "com.hereliesaz.azphalt.light-leak-sweep",
       "version": "1.0.0",
       "name": "Light Leak Sweep",
