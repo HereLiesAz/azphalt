@@ -1,0 +1,10 @@
+Upstream model attribution
+
+- Base model: Liquid AI, LFM3-1.7B, under LFM Open License v1.0.
+- Safety-ablated variant and AD-Q4_K_M GGUF quantization: AtomicChat/LFM3-1.7B-Uncensored-GGUF.
+
+Source model page: https://huggingface.co/AtomicChat/LFM3-1.7B-Uncensored-GGUF
+Pinned model revision: 8851ef23eecf16f8d1bae46408cccd4249284bad
+License: https://huggingface.co/LiquidAI/LFM3-1.7B/raw/main/LICENSE
+
+This package references the remote GGUF by immutable revision, SHA-256 and byte size; it does not bundle or re-host the model weights.
