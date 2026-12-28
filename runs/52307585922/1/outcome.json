@@ -1,0 +1,24 @@
+{
+  "repository": "HereLiesAz/azphalt",
+  "repository_id": "1296954472",
+  "workflow_path": ".github/workflows/promote-searcha2a.yml",
+  "execution_repository": "HereLiesAz/workflows",
+  "run_id": "52307585922",
+  "attempt": "1",
+  "created_at": "2026-12-28T13:44:09Z",
+  "conclusion": "success",
+  "target_sha": "a31cd0694c7e30ba6c08140641b125414cfe74a1",
+  "target_ref": "main",
+  "event": "workflow_dispatch",
+  "archive": {
+    "status": "complete",
+    "bytes": 66445,
+    "parts": [
+      {
+        "name": "logs.zip",
+        "bytes": 66445,
+        "sha": "5ff832866cdfcf073aa261ff9e40fb901c23ae42"
+      }
+    ]
+  }
+}
