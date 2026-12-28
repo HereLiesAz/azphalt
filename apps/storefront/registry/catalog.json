@@ -949,6 +949,17 @@
       "bytes": 6782
     },
     {
+      "id": "com.hereliesaz.azphalt.lfm3-1-7b-atomicchat-uncensored",
+      "version": "1.0.0",
+      "name": "LFM3-1.7B AtomicChat Uncensored AD-Q4_K_M",
+      "kind": "asset",
+      "repo": "(local)",
+      "ref": "(local)",
+      "integrity": "sha256-iEQipmDk9sQpciWJ/c5HlKmFSrvXyzv53eUwl1DB5j0=",
+      "file": "com.hereliesaz.azphalt.lfm3-1-7b-atomicchat-uncensored-1.0.0.azp",
+      "bytes": 6909
+    },
+    {
       "id": "com.hereliesaz.azphalt.light-leak-sweep",
       "version": "1.0.0",
       "name": "Light Leak Sweep",
