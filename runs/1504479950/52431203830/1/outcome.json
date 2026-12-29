@@ -1,0 +1,24 @@
+{
+  "repository": "HereLiesAz/azphalt",
+  "repository_id": "1296954472",
+  "workflow_path": ".github/workflows/release.yml",
+  "execution_repository": "Azcamehere/workflows-overflow",
+  "run_id": "52431203830",
+  "attempt": "1",
+  "created_at": "2026-12-29T02:12:18Z",
+  "conclusion": "success",
+  "target_sha": "8386937c3d2cd34812281ceafdce7e76df45a328",
+  "target_ref": "main",
+  "event": "workflow_dispatch",
+  "archive": {
+    "status": "complete",
+    "bytes": 68950,
+    "parts": [
+      {
+        "name": "logs.zip",
+        "bytes": 68950,
+        "sha": "61c081c03a80a4a781c5ad44748bc23ad4413b58"
+      }
+    ]
+  }
+}
