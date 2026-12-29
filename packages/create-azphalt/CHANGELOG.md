@@ -1,5 +1,11 @@
 # create-azphalt
 
+## 0.5.6
+
+### Patch Changes
+
+- 02f59db: Align the host-app template's TypeScript and Vite ranges with the repository tooling versions.
+
 ## 0.5.5
 
 ### Patch Changes
