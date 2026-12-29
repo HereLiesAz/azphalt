@@ -31,14 +31,14 @@
   "dependencies": {
     "@azphalt/azdk": "workspace:*",
     "@azphalt/azp": "workspace:*",
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "fflate": "^0.8.3",
-    "typescript": "^7.0.2",
-    "vitest": "^5.1.0"
+    "@types/node": "^26.6.12",
+    "fflate": "^0.8.4",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   },
   "sideEffects": false
 }
