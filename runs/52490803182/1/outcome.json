@@ -1,0 +1,24 @@
+{
+  "repository": "HereLiesAz/azphalt",
+  "repository_id": "1296954472",
+  "workflow_path": ".github/workflows/ci.yml",
+  "execution_repository": "HereLiesAz/workflows",
+  "run_id": "52490803182",
+  "attempt": "1",
+  "created_at": "2026-12-29T09:25:27Z",
+  "conclusion": "failure",
+  "target_sha": "0059b61e58fdd4af59b05f63c353626123545857",
+  "target_ref": "dependabot/npm_and_yarn/packages/create-azphalt/templates/template-host-app/templates-6fcd7dae77",
+  "event": "workflow_dispatch",
+  "archive": {
+    "status": "complete",
+    "bytes": 127425,
+    "parts": [
+      {
+        "name": "logs.zip",
+        "bytes": 127425,
+        "sha": "d021d320a77f612bceea2aebd884cbefff5349db"
+      }
+    ]
+  }
+}
