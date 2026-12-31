@@ -216,7 +216,7 @@ kotlin {
 
 android {
     namespace = "com.hereliesaz.azphalt.store"
-    compileSdk = 37
+    compileSdk { version = release(37) { minorApiLevel = 2 } }
 
     defaultConfig {
         applicationId = "com.hereliesaz.azphalt.store"
