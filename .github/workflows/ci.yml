@@ -1,5 +1,5 @@
 # central-source-path: .github/workflows/ci.yml
-# central-source-sha256: 453280087bfdad44573a066e81d8c1b92b185fc1df4ea287aa6360f6b8c10c74
+# central-source-sha256: ecd857b014d32f0f4ef2fd3d66dfd00b596bb49fca34a56d83f511ec14ba05bd
 # This file intentionally contains no repository secrets.
 # central-run-tracker: HereLiesAz/workflows
 name: CI
