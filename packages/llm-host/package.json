@@ -29,7 +29,7 @@
     "@azphalt/azdk": "workspace:*",
     "@azphalt/azp": "workspace:*",
     "blakejs": "^1.2.1",
-    "fflate": "^0.8.3",
+    "fflate": "^0.8.4",
     "tweetnacl": "^1.0.3"
   },
   "sideEffects": false
