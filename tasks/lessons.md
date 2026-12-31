@@ -14,3 +14,5 @@ Rules written after corrections. Read before changing validation and package-ver
 
 - When Compose Multiplatform artifacts require Android API 37.1+, `compileSdk = 37` is only API 37.0. Use AGP's `compileSdk { version = release(37) { minorApiLevel = 2 } }` DSL and keep `targetSdk`/`minSdk` unchanged. Ensure centralized runners have the matching SDK platform installed before the Android compile task.
 - GitHub Actions verified `:checkDebugAarMetadata` and `:compileDebugKotlinAndroid` with the API 37.2 platform installed and JDK 21.
+
+- 2026-12-31: When retiring an app, remove its tracked generated build output and add the output directories to `.gitignore`. Dependabot scans nested `package.json` files in generated `.next/standalone` and server bundles, creating unresolvable update jobs unrelated to the maintained source workspace.
