@@ -16,3 +16,5 @@ Rules written after corrections. Read before changing validation and package-ver
 - GitHub Actions verified `:checkDebugAarMetadata` and `:compileDebugKotlinAndroid` with the API 37.2 platform installed and JDK 21.
 
 - 2026-12-31: When retiring an app, remove its tracked generated build output and add the output directories to `.gitignore`. Dependabot scans nested `package.json` files in generated `.next/standalone` and server bundles, creating unresolvable update jobs unrelated to the maintained source workspace.
+
+- 2026-12-31: When Dependabot cannot reconcile a pnpm workspace security update with an override, update the explicit security floor in `pnpm-workspace.yaml` and regenerate the lock with the repository-pinned pnpm version. Verify the resolved package entries in the lockfile; do not hand-edit package integrity or peer-resolution data.
