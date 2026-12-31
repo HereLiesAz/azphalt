@@ -37,3 +37,7 @@ docs/specs/
 # Generated from pinned Azrienoch 1.1 release during build (tools/sync-store-font.mjs).
 apps/storefront-react/public/fonts/azrienoch-v1.1.woff2
 apps/storefront-cmp/src/commonMain/composeResources/font/azrienoch_vf.ttf
+
+# Retired Next.js storefront build output (apps/storefront is now catalog-only).
+apps/storefront/.next/
+apps/storefront/dist-server/
