@@ -1,10 +1,10 @@
 plugins {
-    kotlin("multiplatform") version "2.4.21"
-    kotlin("plugin.serialization") version "2.4.21"
+    kotlin("multiplatform") version "2.5.0"
+    kotlin("plugin.serialization") version "2.5.0"
     // Kotlin 2.0+ split the Compose compiler into its own plugin, versioned with Kotlin.
-    id("org.jetbrains.kotlin.plugin.compose") version "2.4.21"
-    id("org.jetbrains.compose") version "1.12.2"
-    id("com.android.application") version "9.5.1"
+    id("org.jetbrains.kotlin.plugin.compose") version "2.5.0"
+    id("org.jetbrains.compose") version "1.13.0"
+    id("com.android.application") version "9.5.3"
     // Applied conditionally below — it hard-fails when google-services.json is absent, and that file
     // is a secret this repository does not carry. See `firebaseConfigured`.
     id("com.google.gms.google-services") version "4.6.0" apply false
@@ -186,7 +186,7 @@ kotlin {
         val androidMain by getting {
             dependencies {
                 implementation("androidx.activity:activity-compose:1.13.0")
-                implementation("androidx.core:core-ktx:1.19.1")
+                implementation("androidx.core:core-ktx:1.20.0")
                 implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0")
                 // The verifier. The store app checks a package before handing it over, and
                 // spec/store-app.md requires the host to check it again — this is the same code both
@@ -194,7 +194,7 @@ kotlin {
                 implementation(project(":azp"))
                 // Play Billing: a Play-distributed app selling digital goods cannot send the user to a
                 // web checkout for them (spec/store-app.md § Paid packages).
-                implementation("com.android.billingclient:billing-ktx:9.1.0")
+                implementation("com.android.billingclient:billing-ktx:9.2.1")
 
                 // Firebase, only when it can actually be configured. The BoM pins one compatible set
                 // of versions, so the individual artifacts below carry none of their own.
@@ -206,7 +206,7 @@ kotlin {
                     // `project.dependencies.platform(...)`, not a bare `platform(...)`: a multiplatform
                     // source set's dependency block is a KotlinDependencyHandler, which has no
                     // platform() of its own, so the BOM has to be built through the project's handler.
-                    implementation(project.dependencies.platform("com.google.firebase:firebase-bom:35.2.0"))
+                    implementation(project.dependencies.platform("com.google.firebase:firebase-bom:35.3.0"))
                     implementation("com.google.firebase:firebase-analytics")
                 }
             }
