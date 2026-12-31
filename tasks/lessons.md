@@ -20,3 +20,5 @@ Rules written after corrections. Read before changing validation and package-ver
 - 2026-12-31: Keep the multi-platform app-release trigger scoped to the Compose app, its workspace packages, Gradle configuration, and version/build scripts. An unfiltered `push` makes docs, workflow trackers, and retired generated output launch release builds unnecessarily.
 
 - 2026-12-31: When Dependabot cannot reconcile a pnpm workspace security update with an override, update the explicit security floor in `pnpm-workspace.yaml` and regenerate the lock with the repository-pinned pnpm version. Verify the resolved package entries in the lockfile; do not hand-edit package integrity or peer-resolution data.
+
+- 2026-12-31: Azphalt uses Kotlin 2.5.0, which CodeQL 2.27.7 cannot analyze. The central CodeQL profile temporarily omits the `java-kotlin` language while retaining Actions and JavaScript/TypeScript scans. Re-enable Kotlin when a supported CodeQL bundle is available; do not disable Kotlin extraction inside a Kotlin-only Java/Kotlin job because the Java extractor then sees no source.
