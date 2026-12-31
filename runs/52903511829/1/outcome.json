@@ -1,0 +1,24 @@
+{
+  "repository": "HereLiesAz/azphalt",
+  "repository_id": "1296954472",
+  "workflow_path": ".github/workflows/ci.yml",
+  "execution_repository": "HereLiesAz/workflows",
+  "run_id": "52903511829",
+  "attempt": "1",
+  "created_at": "2026-12-31T04:45:02Z",
+  "conclusion": "cancelled",
+  "target_sha": "2caf5e16d12a667020baba604995eab0872a8bbe",
+  "target_ref": "fix/android-compile-sdk-37-2",
+  "event": "workflow_dispatch",
+  "archive": {
+    "status": "complete",
+    "bytes": 13886,
+    "parts": [
+      {
+        "name": "logs.zip",
+        "bytes": 13886,
+        "sha": "a8864684ef0e736fe0db1dcf8f5302299580b537"
+      }
+    ]
+  }
+}
