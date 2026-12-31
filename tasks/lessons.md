@@ -16,3 +16,5 @@ Rules written after corrections. Read before changing validation and package-ver
 - GitHub Actions verified `:checkDebugAarMetadata` and `:compileDebugKotlinAndroid` with the API 37.2 platform installed and JDK 21.
 
 - 2026-12-31: When retiring an app, remove its tracked generated build output and add the output directories to `.gitignore`. Dependabot scans nested `package.json` files in generated `.next/standalone` and server bundles, creating unresolvable update jobs unrelated to the maintained source workspace.
+
+- 2026-12-31: Keep the multi-platform app-release trigger scoped to the Compose app, its workspace packages, Gradle configuration, and version/build scripts. An unfiltered `push` makes docs, workflow trackers, and retired generated output launch release builds unnecessarily.
