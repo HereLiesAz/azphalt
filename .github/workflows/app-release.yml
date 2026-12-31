@@ -1,5 +1,5 @@
 # central-source-path: .github/workflows/app-release.yml
-# central-source-sha256: 98c7d07f00c0720691142ddefb3f76bac49c7cf47bb5c9e1d5e68cf49c5eb536
+# central-source-sha256: a57d43996f5e210dae163ca23ecc843eb926cc5143ace96e3803ecc369e0b979
 # This file intentionally contains no repository secrets.
 # central-run-tracker: HereLiesAz/workflows
 name: App Release
@@ -7,6 +7,21 @@ on:
   push:
     branches:
       - main
+    paths:
+      - "apps/storefront-cmp/**"
+      - "packages/**"
+      - "gradle/**"
+      - "**/*.gradle"
+      - "**/*.gradle.kts"
+      - "gradle.properties"
+      - "build.gradle.kts"
+      - "settings.gradle.kts"
+      - "pnpm-lock.yaml"
+      - "pnpm-workspace.yaml"
+      - "package.json"
+      - ".changeset/**"
+      - ".github/scripts/**"
+      - "tools/version.mjs"
   workflow_dispatch:
 permissions: {}
 jobs:
