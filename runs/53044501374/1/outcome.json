@@ -1,0 +1,24 @@
+{
+  "repository": "HereLiesAz/azphalt",
+  "repository_id": "1296954472",
+  "workflow_path": ".github/workflows/ci.yml",
+  "execution_repository": "HereLiesAz/workflows",
+  "run_id": "53044501374",
+  "attempt": "1",
+  "created_at": "2026-12-31T21:55:25Z",
+  "conclusion": "success",
+  "target_sha": "eac38f47607fd232036317597a4da6c0043b1b1f",
+  "target_ref": "docs/azphalt-codeql-kotlin-coverage-gap",
+  "event": "workflow_dispatch",
+  "archive": {
+    "status": "complete",
+    "bytes": 127414,
+    "parts": [
+      {
+        "name": "logs.zip",
+        "bytes": 127414,
+        "sha": "682d935323c19d279bf5f92331a1883189eadfb3"
+      }
+    ]
+  }
+}
