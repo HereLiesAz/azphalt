@@ -1,0 +1,24 @@
+{
+  "repository": "HereLiesAz/azphalt",
+  "repository_id": "1296954472",
+  "workflow_path": ".github/workflows/deploy-storefront.yml",
+  "execution_repository": "HereLiesAz/workflows",
+  "run_id": "52880947759",
+  "attempt": "1",
+  "created_at": "2026-12-31T01:44:44Z",
+  "conclusion": "success",
+  "target_sha": "5e177a7754d578b86d56f252364913502c911b34",
+  "target_ref": "main",
+  "event": "workflow_dispatch",
+  "archive": {
+    "status": "complete",
+    "bytes": 90534,
+    "parts": [
+      {
+        "name": "logs.zip",
+        "bytes": 90534,
+        "sha": "1c2a347a71a0e6299d2b33a9d66e1d045cd8ec50"
+      }
+    ]
+  }
+}
