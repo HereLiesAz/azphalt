@@ -21,4 +21,4 @@ jobs:
           set -o pipefail
       - name: Verify AAR metadata and Android compilation
         working-directory: apps/storefront-cmp
-        run: ./gradlew --no-daemon :app:checkDebugAarMetadata :app:compileDebugKotlinAndroid
+        run: ./gradlew --no-daemon :checkDebugAarMetadata :compileDebugKotlinAndroid
