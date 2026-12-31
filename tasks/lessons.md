@@ -18,3 +18,5 @@ Rules written after corrections. Read before changing validation and package-ver
 - 2026-12-31: When retiring an app, remove its tracked generated build output and add the output directories to `.gitignore`. Dependabot scans nested `package.json` files in generated `.next/standalone` and server bundles, creating unresolvable update jobs unrelated to the maintained source workspace.
 
 - 2026-12-31: Keep the multi-platform app-release trigger scoped to the Compose app, its workspace packages, Gradle configuration, and version/build scripts. An unfiltered `push` makes docs, workflow trackers, and retired generated output launch release builds unnecessarily.
+
+- 2026-12-31: When Dependabot cannot reconcile a pnpm workspace security update with an override, update the explicit security floor in `pnpm-workspace.yaml` and regenerate the lock with the repository-pinned pnpm version. Verify the resolved package entries in the lockfile; do not hand-edit package integrity or peer-resolution data.
