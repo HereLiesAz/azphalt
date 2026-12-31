@@ -1,5 +1,5 @@
 # central-source-path: .github/workflows/app-release.yml
-# central-source-sha256: 2150463fc5eba564d0d1a6069b40aef1f36333d8a30d0f2cd0ec8938000a802b
+# central-source-sha256: 98c7d07f00c0720691142ddefb3f76bac49c7cf47bb5c9e1d5e68cf49c5eb536
 # This file intentionally contains no repository secrets.
 # central-run-tracker: HereLiesAz/workflows
 name: App Release
