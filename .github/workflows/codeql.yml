@@ -1,5 +1,5 @@
 # central-source-path: .github/workflows/codeql.yml
-# central-source-sha256: dbc249a3b37c86235ed2cee281b8051ddb656124780c28ac529026f965e2852e
+# central-source-sha256: 264ea94dabf740a867036e7b2019817fa7687865414d719062d571a51cb9cee7
 # This file intentionally contains no repository secrets.
 # central-run-tracker: HereLiesAz/workflows
 name: CodeQL Advanced
