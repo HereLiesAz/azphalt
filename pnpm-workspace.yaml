@@ -20,7 +20,9 @@ allowBuilds:
 # Security floors for transitive dependencies. pnpm 11+ reads settings only from this file,
 # not from package.json's "pnpm" field.
 overrides:
-  "vite@<=6.4.2": "^6.4.3"
+  "vite@<=6.4.5": "^6.4.6"
+  "ws@<8.23.4": "^8.23.4"
+  "hono@<4.13.26": "4.13.26"
   "esbuild@<=0.24.2": ">=0.25.0"
   "postcss@<8.5.23": ">=8.5.23"
   "fast-uri@<3.1.7": "^3.1.7"
