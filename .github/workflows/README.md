@@ -12,7 +12,7 @@ A grey unknown badge means no recorded outcome. No logs are stored in this READM
 | Workflow | Execution | Outcome |
 | --- | --- | --- |
 | App Release | Central | [![Latest outcome](https://workflows.hereliesaz.workers.dev/outcome/1296954472?workflow=.github%2Fworkflows%2Fapp-release.yml)](https://workflows.hereliesaz.workers.dev/outcome/1296954472?workflow=.github%2Fworkflows%2Fapp-release.yml&view=run) |
-| CI | Local | [![Latest outcome](https://workflows.hereliesaz.workers.dev/outcome/1296954472?workflow=.github%2Fworkflows%2Fci.yml)](https://workflows.hereliesaz.workers.dev/outcome/1296954472?workflow=.github%2Fworkflows%2Fci.yml&view=run) |
+| CI | Central | [![Latest outcome](https://workflows.hereliesaz.workers.dev/outcome/1296954472?workflow=.github%2Fworkflows%2Fci.yml)](https://workflows.hereliesaz.workers.dev/outcome/1296954472?workflow=.github%2Fworkflows%2Fci.yml&view=run) |
 | CodeQL Advanced | Central | [![Latest outcome](https://workflows.hereliesaz.workers.dev/outcome/1296954472?workflow=.github%2Fworkflows%2Fcodeql.yml)](https://workflows.hereliesaz.workers.dev/outcome/1296954472?workflow=.github%2Fworkflows%2Fcodeql.yml&view=run) |
 | Deploy Docs | Local | [![Latest outcome](https://workflows.hereliesaz.workers.dev/outcome/1296954472?workflow=.github%2Fworkflows%2Fdeploy-docs.yml)](https://workflows.hereliesaz.workers.dev/outcome/1296954472?workflow=.github%2Fworkflows%2Fdeploy-docs.yml&view=run) |
 | Deploy Storefront | Central | [![Latest outcome](https://workflows.hereliesaz.workers.dev/outcome/1296954472?workflow=.github%2Fworkflows%2Fdeploy-storefront.yml)](https://workflows.hereliesaz.workers.dev/outcome/1296954472?workflow=.github%2Fworkflows%2Fdeploy-storefront.yml&view=run) |
